@@ -4,6 +4,7 @@ BUNKER LINE: WW2 Tower Defense — fact sheet
 Developer        MS Studio Games, Baghdad, Iraq
 Founder          Eng. Mohammed Samir
 Release date     26 November 2026 on Google Play; worldwide launch 27 November 2026
+Latest update    1.0.8, 1 December 2026
 Platform         Android (Google Play)
 Price            Free to play; optional in-app purchases and optional rewarded ads
 Genre            Tower defense, strategy
@@ -23,14 +24,24 @@ fight, call in air strikes and an armored train, research experimental weapons i
 lead with one of four commanders across four regions. Update 1.0.8 adds DEAD TIDE, a zombie
 survival mode, and the Mad Inventions Workshop.
 
-CHART POSITIONS — Google Play, Top New Free, Strategy (AppBrain, 1 December 2026)
-  #27 Indonesia · #34 India · #43 Iran* · #45 Turkey · #46 Portugal* · #46 Saudi Arabia
-  #48 Austria* · #48 Czech Republic* · #48 Denmark* · #52 United States
-  * never advertised in. The Top New Free chart ranks recently released free games; it is not
-    the overall strategy chart.
+CHART POSITIONS — Google Play, Trending, Strategy (read by AppsXray, 1 December 2026)
+  #1 Iraq (from #10 a day earlier) · #1 Libya · #1 Yemen
+  #2 Colombia · #3 Canada, Egypt, Ecuador, Peru · #4 Argentina · #5 United Kingdom, Thailand, Uzbekistan
+  #6 Mexico, Algeria · #7 United States (from #33 a day earlier), Kazakhstan
+  Also: #11 Pakistan · #13 Indonesia · #16 Vietnam · #19 Morocco · #20 Philippines · #29 India · #36 Turkey
+  The Trending chart highlights games whose installs are growing quickly; it is not the chart of the
+  most-downloaded games.
+
+OTHER GOOGLE PLAY CHARTS (read by AppsXray, 1 December 2026)
+  Trending, all games     #14 Yemen · #28 Libya · #52 Egypt · #67 Iraq · #72 Canada (14 countries in all)
+  Top Free, Strategy      #54 Ecuador · #98 Libya · #109 Peru · #112 Argentina · #131 Iraq · #136 Yemen
+                          #139 Colombia · #175 Canada · #190 United Kingdom · #192 Egypt
+  Top New Free, Strategy  #10 Mexico · #13 United Kingdom · #15 Canada, Indonesia · #18 Pakistan, Vietnam
+                          #26 India · #29 United States · #30 Philippines · #38 Turkey
 
 KEY NUMBERS
-  5,400+   installs in the first four days (Google Ads, 27–30 November 2026)
+  8,100+   installs in the first five days, from a small self-funded campaign
+           (Google Ads, 27 November – 1 December 2026)
   4.9 / 5  average player rating (Google Play Console, last 28 days)
   4        updates in the first week (1.0.5 to 1.0.8)
   13       languages

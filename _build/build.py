@@ -20,7 +20,7 @@ PRIVACY = "https://sites.google.com/view/bunkerlineprivacypolicy"
 EMAIL = "mohammedsamir199611@gmail.com"
 FONTS = ("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700"
          "&family=Cairo:wght@700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap")
-VERSION = "20261201"  # cache-buster for css/js
+VERSION = "20261201b"  # cache-buster for css/js
 
 MONTHS_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 MONTHS_AR = ["كانون الثاني", "شباط", "آذار", "نيسان", "أيار", "حزيران", "تموز", "آب", "أيلول", "تشرين الأول", "تشرين الثاني", "كانون الأول"]
@@ -58,6 +58,7 @@ def tokens(s, cur, lang="en"):
     s = s.replace("[[play]]", PLAY + ("&hl=ar" if lang == "ar" else "")).replace("[[privacy]]", PRIVACY).replace("[[email]]", EMAIL)
     s = re.sub(r"\[\[url:([^\]]*)\]\]", lambda m: rel(cur, m.group(1)), s)
     s = re.sub(r"\[\[img:([^\]]*)\]\]", lambda m: rel(cur, "assets/img/" + m.group(1)), s)
+    s = re.sub(r"\[\[flag:([a-z]{2})\]\]", lambda m: flag(cur, m.group(1)), s)
 
     def shot(m):
         key, alt = m.group(1), m.group(2)
@@ -66,6 +67,11 @@ def tokens(s, cur, lang="en"):
         return (f'<a href="{full}" data-lb="g"><img src="{thumb}" alt="{esc(alt)}" width="540" height="960" loading="lazy" decoding="async"></a>')
     s = re.sub(r"\[\[shot:([a-z0-9-]+):([^\]]*)\]\]", shot, s)
     return s
+
+
+def flag(cur, code):
+    """A small flag next to a country's name (the name itself is always written, so the picture has no alt)."""
+    return f'<img class="fl" src="{rel(cur, f"assets/img/flags/{code}.svg")}" alt="" width="512" height="370" loading="lazy" decoding="async">'
 
 
 LATIN_NAMES = ["BUNKER LINE: WW2 Tower Defense", "Google Play Console", "Great Panjandrum", "THE TIDE GIANT", "MS Studio Games",
@@ -80,6 +86,11 @@ def bidi_wrap(markup):
         if part and not part.startswith("<"):
             parts[i] = _LATIN_RE.sub(lambda m: f'<bdi class="nw">{m.group(0)}</bdi>', part)
     return "".join(parts)
+
+
+def bw(lang, text):
+    """Plain words, escaped; on Arabic pages the Latin names keep their own direction, so a digit after one stays in place."""
+    return bidi_wrap(esc(text)) if lang == "ar" else esc(text)
 
 
 def fmt_date(iso, lang):
@@ -237,8 +248,30 @@ def card(lang, cur, slug, cls="", eager=False):
     return f"""<a class="card {cls}" href="{href}">
 <figure><img src="{img_src}" alt="{esc(t['hero_alt'])}" width="{widths[0]}" height="{round(widths[0]*9/16)}" {'fetchpriority="high"' if eager else 'loading="lazy"'} decoding="async"></figure>
 <div class="body"><div class="meta"><span class="tag">{esc(t['kicker'])}</span><time datetime="{a['date']}">{fmt_date(a['date'], lang)}</time></div>
-<h3>{esc(t['title'])}</h3><p>{esc(t['dek'])}</p></div>
+<h3>{bw(lang, t['title'])}</h3><p>{bw(lang, t['dek'])}</p></div>
 </a>"""
+
+
+def award(lang, cur):
+    """The gold #1 seal of the hero: links to the news."""
+    u = UI[lang]
+    where = "".join(f"<span>{flag(cur, c)}{esc(n)}</span>" for p, c, n, _ in PRESS[lang]["charts"] if p == "1").replace(' loading="lazy"', "")
+    lau = rel(cur, "assets/img/laurel-gold.webp")
+    return f"""<a class="award" href="{rel(cur, page_path(lang, 'news/number-one-trending/'))}" aria-label="{esc(u['award_label'])}">
+<span class="aw-top"><img src="{lau}" alt="" width="173" height="360"><img class="aw-n" src="{rel(cur, 'assets/img/number-one-gold.webp')}" alt="#1" width="465" height="300"><img class="aw-r" src="{lau}" alt="" width="173" height="360"></span>
+<span class="aw-t">{esc(u['award_title'])}</span>
+<span class="aw-w">{where}</span>
+<span class="aw-s">{bw(lang, u['award_src'])}</span>
+</a>"""
+
+
+def rank_strip(lang, cur):
+    """The sixteen top-ten countries in one line under the numbers."""
+    chips = ""
+    for p, c, n, _ in PRESS[lang]["charts"]:
+        cls = ' class="first"' if p == "1" else ""
+        chips += f'<li{cls}>{flag(cur, c)}<span>{esc(n)}</span><b dir="ltr">#{p}</b></li>'
+    return f"""<div class="strip"><p>{bw(lang, UI[lang]['strip_title'])}</p><ul tabindex="0" aria-label="{esc(UI[lang]['strip_title'])}">{chips}</ul></div>"""
 
 
 # ------------------------------------------------------------------------------------------------ pages
@@ -262,13 +295,15 @@ def page_home(lang):
 <img class="hero-logo" src="{rel(cur, 'assets/img/logo-900.webp')}" alt="BUNKER LINE" width="900" height="637" fetchpriority="high">
 <p class="hero-tag">{u['hero_tag']}</p>
 <div class="btn-row"><a class="btn btn-gold" href="{play}" rel="noopener">{ICON['play']}{esc(u['cta'])}</a><a class="btn btn-ghost" href="{rel(cur, page_path(lang, 'press/'))}">{esc(u['press_btn'])}</a></div>
+{award(lang, cur)}
 </div>
 </section>
 <section class="stats" aria-label="{'أرقام' if lang == 'ar' else 'Numbers'}">
 <div class="wrap"><div class="stats-grid">
 {''.join(f'<div class="stat"><span class="num" dir="ltr">{esc(n)}</span><span class="lbl">{esc(l)}</span></div>' for n, l in u['stats'])}
 </div>
-<p class="stats-src">{esc(u['stats_src'])}</p></div>
+{rank_strip(lang, cur)}
+<p class="stats-src">{bw(lang, u['stats_src'])}</p></div>
 </section>
 <section class="section" id="game">
 <div class="wrap">
@@ -336,12 +371,13 @@ def page_article(lang, slug):
         body = bidi_wrap(body)
     mins = read_minutes(t["body"], lang)
     canon = SITE + "/" + cur
+    published = f"{a['date']}T{a.get('time', '09:00')}:00+03:00"
     ld = [{"@context": "https://schema.org", "@type": "NewsArticle", "headline": t["short"][:110], "description": t["dek"],
-           "image": [SITE + "/assets/img/" + a["og"][lang]], "datePublished": a["date"] + "T09:00:00+03:00",
-           "dateModified": a["date"] + "T09:00:00+03:00", "inLanguage": lang, "mainEntityOfPage": canon,
+           "image": [SITE + "/assets/img/" + a["og"][lang]], "datePublished": published,
+           "dateModified": a.get("modified", published), "inLanguage": lang, "mainEntityOfPage": canon,
            "author": {"@type": "Organization", "name": "MS Studio Games", "url": SITE + "/studio/"}, "publisher": ORG}]
     o = head(lang, cur, f"{t['short']} | BUNKER LINE", t["dek"], a["og"][lang], alt, ld, og_type="article",
-             extra=f'<meta property="article:published_time" content="{a["date"]}T09:00:00+03:00">\n')
+             extra=f'<meta property="article:published_time" content="{published}">\n<meta property="article:modified_time" content="{a.get("modified", published)}">\n')
     o += header(lang, cur, alt, page_path(lang, "news/"))
     base, widths = a["hero"][lang]
     share_url = canon
@@ -352,8 +388,8 @@ def page_article(lang, slug):
     o += f"""<article>
 <header class="article-head"><div class="wrap">
 <a class="kicker" href="{rel(cur, page_path(lang, 'news/'))}" style="text-decoration:none">{esc(t['kicker'])}</a>
-<h1>{esc(t['title'])}</h1>
-<p class="dek">{esc(t['dek'])}</p>
+<h1>{bw(lang, t['title'])}</h1>
+<p class="dek">{bw(lang, t['dek'])}</p>
 <div class="byline"><span class="who"><img src="{rel(cur, 'assets/img/icon-192.png')}" alt="" width="32" height="32">{esc(u['by'])}</span>
 <span>{u['published']} <time datetime="{a['date']}">{fmt_date(a['date'], lang)}</time></span><span>{read_label(mins, lang)}</span></div>
 </div></header>
@@ -386,10 +422,12 @@ def page_press(lang):
     o += header(lang, cur, alt, cur)
     facts = "".join(f"<div><dt>{esc(k)}</dt><dd>{tokens(v, cur, lang)}</dd></div>" for k, v in p["facts"])
     zip_href = rel(cur, "assets/press/bunker-line-press-kit.zip")
-    bw = bidi_wrap if lang == "ar" else (lambda x: x)
+    wrap = bidi_wrap if lang == "ar" else (lambda x: x)
     feats = "".join(f"<li>{esc(f)}</li>" for f in p["features"])
-    rows = "".join(f'<tr><td class="n" dir="ltr">#{n}</td><td>{esc(c)}</td><td class="x">{esc(x)}</td></tr>' for n, c, x in p["charts"])
-    nums = "".join(f'<div><b dir="ltr">{esc(a)}</b><span>{esc(b)}</span><small>{esc(c)}</small></div>' for a, b, c in p["numbers"])
+    rows = "".join(f'<tr><td class="n"><bdi dir="ltr">#{n}</bdi></td><td>{flag(cur, code)} {esc(c)}</td><td class="x"><bdi>{esc(x)}</bdi></td></tr>' for n, code, c, x in p["charts"])
+    more = "".join(f"<dt>{bw(lang, a)}</dt><dd>{bw(lang, b)}</dd>" for a, b in p["charts_more"])
+    n1 = f"bunker-line-number-one-{lang}-1920x1080.jpg"
+    nums = "".join(f'<div><b dir="ltr">{esc(a)}</b><span>{esc(b)}</span><small>{bw(lang, c)}</small></div>' for a, b, c in p["numbers"])
     keys = ["defend", "upgrade", "lab", "tactics", "boss", "endless", "kamikaze", "harbour"]
     names = dict((k, t) for k, t, _ in UI[lang]["features"])
     alts_en = {"defend": "Hold the beach", "upgrade": "Upgrade mid-battle", "lab": "The Secret Lab", "tactics": "Orders from HQ", "boss": "Boss battle: THE BRUTE", "endless": "THE LAST LINE endless mode", "kamikaze": "The Pacific: stop the kamikaze", "harbour": "Defend the harbour"}
@@ -405,12 +443,15 @@ def page_press(lang):
 <div class="wrap press-layout">
 <aside class="factsheet"><h2>{esc(p['fs_title'])}</h2><dl>{facts}</dl><a class="btn btn-gold" href="{zip_href}" download>{ICON['dl']}{esc(p['zip_btn'])}</a></aside>
 <div class="press-main">
-<section><h2>{esc(p['s_desc'])}</h2>{bw(p['description'])}</section>
-<section><h2>{esc(p['s_history'])}</h2>{bw(p['history'])}<p><a class="link-arrow" href="{rel(cur, page_path(lang, 'news/charts-five-days/'))}">{esc(ARTICLES['charts-five-days'][lang]['kicker'])}</a></p></section>
+<section><h2>{esc(p['s_desc'])}</h2>{wrap(p['description'])}</section>
+<section><h2>{esc(p['s_history'])}</h2>{wrap(p['history'])}<p><a class="link-arrow" href="{rel(cur, page_path(lang, 'news/number-one-trending/'))}">{esc(p['charts_link'])}</a></p></section>
 <section><h2>{esc(p['s_features'])}</h2><ul>{feats}</ul></section>
-<section><h2>{esc(p['s_charts'])}</h2><p class="muted">{esc(p['charts_intro'])}</p>
-<table class="chart-table"><thead><tr><th>{p['charts_cols'][0]}</th><th>{p['charts_cols'][1]}</th><th></th></tr></thead><tbody>{rows}</tbody></table>
-<p class="note">{esc(p['charts_note'])}</p></section>
+<section><h2>{esc(p['s_charts'])}</h2><p class="muted">{bw(lang, p['charts_intro'])}</p>
+<table class="chart-table"><thead><tr><th>{p['charts_cols'][0]}</th><th>{p['charts_cols'][1]}</th><th>{p['charts_cols'][2]}</th></tr></thead><tbody>{rows}</tbody></table>
+<dl class="chart-more">{more}</dl>
+<p class="note">{bw(lang, p['charts_note'])}</p>
+<a class="keyart" href="{rel(cur, 'assets/press/' + n1)}" data-lb="numberone" style="display:block">{hero_img(cur, f'hero-number-one-{lang}', (960, 1920), ARTICLES['number-one-trending'][lang]['hero_alt'], sizes="(max-width: 1000px) 100vw, 800px")}</a>
+<div class="dl-row"><a class="dl" href="{rel(cur, 'assets/press/' + n1)}" download>{ICON["dl"]}{esc(p['charts_img'])}</a></div></section>
 <section><h2>{esc(p['s_numbers'])}</h2><div class="numbers">{nums}</div></section>
 <section><h2>{esc(p['s_images'])}</h2>
 <h3>{esc(p['img_keyart'])}</h3>
@@ -442,13 +483,13 @@ def page_studio(lang):
     values = "".join(f"<div><h3>{esc(a)}</h3><p>{esc(b)}</p></div>" for a, b in s["values"])
     meta = "".join(f"<p>{esc(m)}</p>" for m in s["founder_meta"])
     play = PLAY + ("&amp;hl=ar" if lang == "ar" else "")
-    bw = bidi_wrap if lang == "ar" else (lambda x: x)
+    wrap = bidi_wrap if lang == "ar" else (lambda x: x)
     o += f"""<section class="studio-hero">{hero_img(cur, 'hero-studio', (960, 1920), s['hero_alt'], eager=True)}
 <div class="over"><div class="wrap"><span class="kicker">{'الاستوديو' if lang == 'ar' else 'Studio'}</span><h1>{esc(s['title'])}</h1><p class="lead">{esc(s['lead'])}</p></div></div></section>
-<section class="section tight"><div class="read prose" style="padding:0">{bw(tokens(s['who'], cur, lang))}</div></section>
+<section class="section tight"><div class="read prose" style="padding:0">{wrap(tokens(s['who'], cur, lang))}</div></section>
 <section class="section tight alt"><div class="wrap founder">
 <div class="founder-card"><div class="mono" aria-hidden="true">MS</div><h3>{esc(s['founder_name'])}</h3><p style="color:var(--gold)">{esc(s['founder_role'])}</p>{meta}</div>
-<div class="prose" style="padding:0"><span class="kicker">{esc(s['s_founder'])}</span>{bw(s['founder_text'])}<a class="link-arrow" href="{rel(cur, page_path(lang, 'news/the-developer/'))}">{esc(s['founder_link'])}</a></div>
+<div class="prose" style="padding:0"><span class="kicker">{esc(s['s_founder'])}</span>{wrap(s['founder_text'])}<a class="link-arrow" href="{rel(cur, page_path(lang, 'news/the-developer/'))}">{esc(s['founder_link'])}</a></div>
 </div></section>
 <section class="section tight"><div class="wrap"><div class="section-head"><span class="kicker">{esc(s['s_games'])}</span><h2>{esc(s['s_games'])}</h2></div>
 <div class="games">
