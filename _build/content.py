@@ -36,7 +36,7 @@ ARTICLES = {
 <p class="note">The Top New Free chart ranks free games released recently. It is not Google Play’s overall strategy chart. Positions: AppBrain, Google Play Top New Free — Strategy, 1 December 2026.</p>
 
 <h2>A small campaign, and the part nobody paid for</h2>
-<p>The studio is open about how the first players arrived: through a small, self-funded Google Ads campaign in a handful of regions. Google Play Console data show more than 2,000 downloads in the game’s first three days on Google Play (26–28 November).</p>
+<p>The studio is open about how the first players arrived: through a small, self-funded Google Ads campaign in a handful of regions. That campaign alone brought more than 5,400 installs in the first four days after the global launch, according to Google Ads (27–30 November).</p>
 <p>What followed was not paid for. BUNKER LINE also appeared on the new-strategy charts in Iran, Portugal, Austria, the Czech Republic and Denmark, five countries where it has never been advertised. Early players have given the game an average rating of 4.9 out of 5, according to Google Play Console.</p>
 
 <h2>The game</h2>
@@ -59,7 +59,7 @@ ARTICLES = {
 <h3>Sources</h3>
 <ul class="sources">
 <li>Chart positions: AppBrain, Google Play “Top New Free” — Strategy, by country, 1 December 2026.</li>
-<li>Downloads: Google Play Console, device acquisitions, 26–28 November 2026 (the latest days in the console on 1 December).</li>
+<li>Installs: Google Ads, app campaign installs, 27–30 November 2026.</li>
 <li>Player rating: Google Play Console, average rating over the last 28 days, as of 1 December 2026.</li>
 </ul>
 """,
@@ -80,7 +80,7 @@ ARTICLES = {
 <p class="note">قائمة «أفضل الألعاب المجانية الجديدة» ترتّب الألعاب المجانية التي صدرت حديثاً، وليست القائمة العامة لكل ألعاب الاستراتيجية على Google Play. المصدر: AppBrain، 1 كانون الأول 2026.</p>
 
 <h2>حملة إعلانية صغيرة، وما جاء بعدها دون إعلان</h2>
-<p>يتحدث الاستوديو بشفافية عن مصدر لاعبيه الأوائل: حملة إعلانية صغيرة على Google Ads بتمويل ذاتي، استهدفت عدداً محدوداً من المناطق. وتُظهر بيانات Google Play Console أكثر من 2,000 تنزيل خلال أول ثلاثة أيام للعبة على Google Play (من 26 إلى 28 تشرين الثاني).</p>
+<p>يتحدث الاستوديو بشفافية عن مصدر لاعبيه الأوائل: حملة إعلانية صغيرة على Google Ads بتمويل ذاتي، استهدفت عدداً محدوداً من المناطق. وجلبت هذه الحملة وحدها أكثر من 5,400 تثبيت خلال أول أربعة أيام من الإطلاق العالمي، بحسب Google Ads (من 27 إلى 30 تشرين الثاني).</p>
 <p>أما ما تلا ذلك فلم يكن مدفوعاً: فقد ظهرت BUNKER LINE أيضاً في قوائم الاستراتيجية الجديدة في إيران والبرتغال والنمسا والتشيك والدنمارك، وهي خمس دول لم تُعرض فيها أي إعلانات للعبة. ومنح اللاعبون الأوائل اللعبة متوسط تقييم 4.9 من 5، بحسب Google Play Console.</p>
 
 <h2>عن اللعبة</h2>
@@ -103,7 +103,7 @@ ARTICLES = {
 <h3>المصادر</h3>
 <ul class="sources">
 <li>مواقع الترتيب: AppBrain، قائمة «أفضل الألعاب المجانية الجديدة» – استراتيجية على Google Play حسب الدولة، 1 كانون الأول 2026.</li>
-<li>التنزيلات: Google Play Console، عدد الأجهزة المكتسبة، 26–28 تشرين الثاني 2026 (آخر الأيام المتوفرة في الكونسول بتاريخ 1 كانون الأول).</li>
+<li>التثبيتات: Google Ads، تثبيتات الحملة الإعلانية، 27–30 تشرين الثاني 2026.</li>
 <li>تقييم اللاعبين: Google Play Console، متوسط التقييم لآخر 28 يوماً حتى 1 كانون الأول 2026.</li>
 </ul>
 """,
@@ -378,8 +378,8 @@ UI = {
   "hero_pill": "Update 1.0.8: DEAD TIDE + Mad Inventions Workshop",
   "hero_tag": "<strong>Hold the line.</strong> A WW2 tower-defense strategy game where every battle can be won more than one way. Made in Baghdad.",
   "press_btn": "Press kit",
-  "stats": [("#27", "Indonesia · Top New Free Strategy"), ("#52", "United States · Top New Free Strategy"), ("10", "countries on the new-strategy charts"), ("2,000+", "downloads in the first three days on Google Play"), ("4.9", "average player rating")],
-  "stats_src": "Chart positions: AppBrain, Google Play Top New Free — Strategy, 1 December 2026. Downloads (26–28 November) and rating: Google Play Console.",
+  "stats": [("#27", "Indonesia · Top New Free Strategy"), ("#52", "United States · Top New Free Strategy"), ("10", "countries on the new-strategy charts"), ("5,400+", "installs in the first four days"), ("4.9", "average player rating")],
+  "stats_src": "Chart positions: AppBrain, Google Play Top New Free — Strategy, 1 December 2026. Installs: Google Ads, 27–30 November. Rating: Google Play Console.",
   "game_kicker": "The game",
   "game_title": "Every battle can be won more than one way.",
   "game_lead": "Landing craft storm a 1940s coastline wave after wave: infantry, flamers, tanks, bombers, kamikaze planes and suicide boats. Build your guns, call in the air strike, set your traps and hold the line.",
@@ -433,8 +433,8 @@ UI = {
   "hero_pill": "التحديث 1.0.8: المدّ الميت + مصنع الاختراعات المجنونة",
   "hero_tag": "<strong>اصمد على الخط.</strong> لعبة استراتيجية ودفاع من أجواء الحرب العالمية الثانية، وكل معركة فيها يمكن الفوز بها بأكثر من طريقة. صُنعت في بغداد.",
   "press_btn": "الملف الصحفي",
-  "stats": [("#27", "إندونيسيا · أفضل الألعاب المجانية الجديدة – استراتيجية"), ("#52", "الولايات المتحدة · أفضل الألعاب المجانية الجديدة – استراتيجية"), ("10", "دول في قوائم الاستراتيجية الجديدة"), ("+2,000", "تنزيل في أول ثلاثة أيام على Google Play"), ("4.9", "متوسط تقييم اللاعبين")],
-  "stats_src": "مواقع الترتيب: AppBrain، قائمة «أفضل الألعاب المجانية الجديدة» – استراتيجية على Google Play، 1 كانون الأول 2026. التنزيلات (26–28 تشرين الثاني) والتقييم: Google Play Console.",
+  "stats": [("#27", "إندونيسيا · أفضل الألعاب المجانية الجديدة – استراتيجية"), ("#52", "الولايات المتحدة · أفضل الألعاب المجانية الجديدة – استراتيجية"), ("10", "دول في قوائم الاستراتيجية الجديدة"), ("+5,400", "تثبيت في أول أربعة أيام"), ("4.9", "متوسط تقييم اللاعبين")],
+  "stats_src": "مواقع الترتيب: AppBrain، قائمة «أفضل الألعاب المجانية الجديدة» – استراتيجية على Google Play، 1 كانون الأول 2026. التثبيتات: Google Ads، 27–30 تشرين الثاني. التقييم: Google Play Console.",
   "game_kicker": "اللعبة",
   "game_title": "كل معركة يمكن الفوز بها بأكثر من طريقة.",
   "game_lead": "زوارق الإنزال تهاجم ساحلاً من أربعينيات القرن الماضي موجةً بعد موجة: مشاة، وجنود لهب، ودبابات، وقاذفات، وطائرات كاميكازي، وزوارق انتحارية. ابنِ مدافعك، واستدعِ الغارة الجوية، وانصب فخاخك، واصمد على الخط.",
@@ -518,7 +518,7 @@ PRESS = {
   "charts": [("27", "Indonesia", ""), ("34", "India", ""), ("43", "Iran", "No advertising"), ("45", "Turkey", ""), ("46", "Portugal", "No advertising"), ("46", "Saudi Arabia", ""), ("48", "Austria", "No advertising"), ("48", "Czech Republic", "No advertising"), ("48", "Denmark", "No advertising"), ("52", "United States", "")],
   "charts_note": "The Top New Free chart ranks free games released recently; it is not the overall strategy chart.",
   "s_numbers": "Key numbers",
-  "numbers": [("2,000+", "downloads in the first three days on Google Play", "Google Play Console, 26–28 Nov 2026"), ("4.9 / 5", "average player rating", "Google Play Console, last 28 days"), ("4", "updates in the first week", "1.0.5 to 1.0.8"), ("13", "languages", "in the game")],
+  "numbers": [("5,400+", "installs in the first four days", "Google Ads, 27–30 Nov 2026"), ("4.9 / 5", "average player rating", "Google Play Console, last 28 days"), ("4", "updates in the first week", "1.0.5 to 1.0.8"), ("13", "languages", "in the game")],
   "s_images": "Images",
   "img_keyart": "Key art, update 1.0.8 (3840 × 2160)",
   "img_shots": "Screenshots (English)",
@@ -579,7 +579,7 @@ PRESS = {
   "charts": [("27", "إندونيسيا", ""), ("34", "الهند", ""), ("43", "إيران", "دون إعلانات"), ("45", "تركيا", ""), ("46", "البرتغال", "دون إعلانات"), ("46", "السعودية", ""), ("48", "النمسا", "دون إعلانات"), ("48", "التشيك", "دون إعلانات"), ("48", "الدنمارك", "دون إعلانات"), ("52", "الولايات المتحدة", "")],
   "charts_note": "قائمة «أفضل الألعاب المجانية الجديدة» ترتّب الألعاب المجانية التي صدرت حديثاً، وليست القائمة العامة لألعاب الاستراتيجية.",
   "s_numbers": "أرقام رئيسية",
-  "numbers": [("+2,000", "تنزيل في أول ثلاثة أيام على Google Play", "Google Play Console، 26–28 تشرين الثاني 2026"), ("4.9 / 5", "متوسط تقييم اللاعبين", "Google Play Console، آخر 28 يوماً"), ("4", "تحديثات في الأسبوع الأول", "من 1.0.5 إلى 1.0.8"), ("13", "لغة", "داخل اللعبة")],
+  "numbers": [("+5,400", "تثبيت في أول أربعة أيام", "Google Ads، 27–30 تشرين الثاني 2026"), ("4.9 / 5", "متوسط تقييم اللاعبين", "Google Play Console، آخر 28 يوماً"), ("4", "تحديثات في الأسبوع الأول", "من 1.0.5 إلى 1.0.8"), ("13", "لغة", "داخل اللعبة")],
   "s_images": "الصور",
   "img_keyart": "الصورة الرئيسية للتحديث 1.0.8 (3840 × 2160)",
   "img_shots": "لقطات الشاشة (العربية)",

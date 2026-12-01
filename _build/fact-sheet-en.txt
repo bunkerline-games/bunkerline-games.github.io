@@ -30,7 +30,7 @@ CHART POSITIONS — Google Play, Top New Free, Strategy (AppBrain, 1 December 20
     the overall strategy chart.
 
 KEY NUMBERS
-  2,000+   downloads in the first three days on Google Play (Google Play Console, 26–28 November 2026)
+  5,400+   installs in the first four days (Google Ads, 27–30 November 2026)
   4.9 / 5  average player rating (Google Play Console, last 28 days)
   4        updates in the first week (1.0.5 to 1.0.8)
   13       languages
