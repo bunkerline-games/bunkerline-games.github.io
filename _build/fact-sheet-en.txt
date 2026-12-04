@@ -14,7 +14,7 @@ Languages        13: English, Arabic, French, German, Spanish, Italian, Portugue
 Offline          The full campaign plays offline
 Website          https://bunkerline-games.github.io/
 Google Play      https://play.google.com/store/apps/details?id=com.bunkerline.game
-Press contact    mohammedsamir199611@gmail.com
+Press contact    support@msstudiogames.com
 
 DESCRIPTION
 BUNKER LINE is a World War II tower-defense strategy game where every battle can be won more than

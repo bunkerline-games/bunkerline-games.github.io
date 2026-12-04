@@ -17,7 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://bunkerline-games.github.io"
 PLAY = "https://play.google.com/store/apps/details?id=com.bunkerline.game"
 PRIVACY = "https://sites.google.com/view/bunkerlineprivacypolicy"
-EMAIL = "mohammedsamir199611@gmail.com"
+EMAIL = "support@msstudiogames.com"
 FONTS = ("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700"
          "&family=Cairo:wght@700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap")
 VERSION = "20261201b"  # cache-buster for css/js
