@@ -16,14 +16,134 @@ Evening of 1 December 2026, AppsXray (appsxray.com/app/com.bunkerline.game and t
 - Top New Free, Strategy: MX 10, GB 13, CA 15, ID 15, PK 18, VN 18, IN 26, US 29, PH 30, TR 38; most other countries show one shared list.
 - Google Ads installs 27 Nov - 1 Dec: 8,181. Play Console rating, last 28 days: 4.909. Play badge 5K+.
 - Play event "1.0.8 Major update": 3 - 22 December 2026.
+4 December 2026 (the New Zealand news; the same facts as msstudiogames.com):
+- Trending, Strategy, 3 Dec: NZ 1 (not on the chart on 2 Dec), SG 2, GE 3. Top Free, Strategy, NZ, 3 Dec: 36.
+- Best Trending, Strategy position of each country, 28 Nov - 3 Dec (AppsXray, all 143 countries read on 4 Dec; 25 in the top ten):
+  NZ 1, SG 2, CO 2, CA 3, GE 3, PE 3, EC 3, KZ 4, AR 4, GB 5, TH 5, UZ 5, MX 6, ES 7, TR 7, US 7, CL 8, AZ 9;
+  Arab countries (always a note under the others, the owner's rule): IQ 1, LY 1, YE 1, EG 3, LB 6, DZ 6, JO 7.
+- Installs: Google Play Console device acquisitions 26 Nov - 1 Dec = 11,730 ("11,700+ in the first six days"); about seven in
+  ten came through our Google Ads campaign, so the words say most of them came from it. NZ and SG are campaign countries.
+- Rating: 4.7, the public Google Play store page, 3 Dec. Updates: 1.0.5 27 Nov ... 1.0.9 2 Dec (five in the first week).
 """
 
-ARTICLE_ORDER = ["number-one-trending", "update-1-0-8-dead-tide", "the-developer", "charts-five-days", "first-week-updates", "whats-next"]
+ARTICLE_ORDER = ["number-one-in-new-zealand", "number-one-trending","update-1-0-8-dead-tide", "the-developer", "charts-five-days", "first-week-updates", "whats-next"]
 
 ARTICLES = {
 # ---------------------------------------------------------------------------------------------------------------
+"number-one-in-new-zealand": {
+  "date": "2026-12-04", "time": "10:00",
+  "hero": {"en": ("hero-nz-en", (960, 1920)), "ar": ("hero-nz-ar", (960, 1920))},
+  "og": {"en": "og/og-nz-en.jpg", "ar": "og/og-nz-ar.jpg"},
+  "en": {
+    "kicker": "On the charts",
+    "title": "One week after launch, BUNKER LINE is number one on Google Play’s Trending Strategy chart in New Zealand",
+    "short": "BUNKER LINE is #1 on Google Play’s Trending Strategy chart in New Zealand",
+    "dek": "The WW2 strategy game from Baghdad entered New Zealand’s chart straight at the top on 3 December, and in its first week it reached the top ten in 25 countries, among them Singapore, Canada, the United Kingdom and the United States.",
+    "hero_alt": "BUNKER LINE’s commanders behind a golden number one, with the flag of New Zealand: #1 trending strategy game",
+    "body": """
+<p class="dateline"><strong>BAGHDAD, IRAQ — 4 December 2026.</strong> One week after its global launch, BUNKER LINE is <strong>number one on Google Play’s Trending chart for strategy games in New Zealand</strong>. The World War II tower-defense game, designed and developed by Iraqi engineer Mohammed Samir, entered New Zealand’s chart on 3 December straight at the top, ahead of games such as Whiteout Survival. The same day it was second in Singapore and third in Georgia, according to AppsXray, a service that reads Google Play’s charts every day.</p>
+<div class="podium">
+<div>[[flag:nz]]<b dir="ltr">#1</b><span>New Zealand</span><small>New on the chart, 3 December</small></div>
+<div>[[flag:sg]]<b dir="ltr">#2</b><span>Singapore</span><small>3 December</small></div>
+<div>[[flag:ge]]<b dir="ltr">#3</b><span>Georgia</span><small>3 December</small></div>
+</div>
+<p>In its first week on Google Play, from 28 November to 3 December, the game reached the <strong>top ten of the same chart in 25 countries</strong>. Besides New Zealand, Singapore and Georgia, these are its best positions outside the Arab world:</p>
+<ul class="board">
+<li>[[flag:co]]<span>Colombia</span><b>#2</b></li><li>[[flag:ca]]<span>Canada</span><b>#3</b></li><li>[[flag:pe]]<span>Peru</span><b>#3</b></li>
+<li>[[flag:ec]]<span>Ecuador</span><b>#3</b></li><li>[[flag:kz]]<span>Kazakhstan</span><b>#4</b></li><li>[[flag:ar]]<span>Argentina</span><b>#4</b></li>
+<li>[[flag:gb]]<span>United Kingdom</span><b>#5</b></li><li>[[flag:th]]<span>Thailand</span><b>#5</b></li><li>[[flag:uz]]<span>Uzbekistan</span><b>#5</b></li>
+<li>[[flag:mx]]<span>Mexico</span><b>#6</b></li><li>[[flag:es]]<span>Spain</span><b>#7</b></li><li>[[flag:tr]]<span>Türkiye</span><b>#7</b></li>
+<li>[[flag:us]]<span>United States</span><b>#7</b></li><li>[[flag:cl]]<span>Chile</span><b>#8</b></li><li>[[flag:az]]<span>Azerbaijan</span><b>#9</b></li>
+</ul>
+<p class="note">In the Arab world, BUNKER LINE was first in Iraq, Libya and Yemen on 1 December, third in Egypt, sixth in Lebanon and Algeria, and seventh in Jordan. <a href="[[url:news/number-one-trending/]]">Read that news</a>.</p>
+<p class="note">Google Play’s Trending chart highlights, country by country, the games whose installs are growing quickly. It is not the chart of the most-downloaded games. Positions: each country’s best position on Google Play Trending, Strategy, from 28 November to 3 December 2026, as read by AppsXray.</p>
+
+<h2>On the Top Free chart too</h2>
+<p>In New Zealand, BUNKER LINE also stood at #36 on Google Play’s main <strong>Top Free</strong> chart for strategy games on 3 December, the chart that ranks new and established games together.</p>
+
+<h2>How the players arrive</h2>
+<p>The studio is open about where its players come from. A small, self-funded Google Ads campaign runs in some of these countries, New Zealand and Singapore among them, and most of the more than 11,700 installs of the first six days came through it, according to Google Play Console (26 November to 1 December). The chart positions show how quickly the game is growing there. What players think after they play is in their rating: 4.7 out of 5 on Google Play.</p>
+
+<h2>Five updates in the first week</h2>
+<p>The game has received five updates since its launch. The latest, <strong>1.0.9</strong> on 2 December, brings the first <strong>BUNKER PASS</strong>: Season 1, TIDE HUNTERS, with 30 levels of rewards over 30 days, two exclusive weapons and KRAKEN, a new commander found only in the pass. <a href="[[url:news/update-1-0-8-dead-tide/]]">DEAD TIDE, the zombie survival mode of update 1.0.8</a>, now opens after the fifth battle of the campaign, and its week has seven different nights.</p>
+<p>Next comes MY BASE, the player’s own island behind the front line, built from the iron of every battle. It is in development for the next big update, and the studio has shared <a href="https://msstudiogames.com/news/first-look-my-base/" rel="noopener">a first look</a>.</p>
+
+<h2>Made in Baghdad</h2>
+<p>Mohammed Samir, 30, is an engineer and a graduate of the University of Technology in Baghdad. He built BUNKER LINE on his own. A second team member has since joined, and the project has become MS Studio Games, an independent studio that plans to release six games. <a href="[[url:news/the-developer/]]">Read his story</a>.</p>
+
+<h2>Availability</h2>
+<p>BUNKER LINE: WW2 Tower Defense is free to play on <a href="[[play]]">Google Play</a> in 13 languages, with optional in-app purchases. The full campaign can be played offline.</p>
+
+<div class="boiler"><h3>About MS Studio Games</h3>
+<p>MS Studio Games is an independent game studio based in Baghdad, Iraq, founded by engineer Mohammed Samir. Its first game, BUNKER LINE: WW2 Tower Defense, launched worldwide on Google Play in November 2026. The studio is working on five more games.</p>
+<p><strong>Media contact:</strong> Mohammed Samir, founder — <a href="mailto:[[email]]">[[email]]</a><br><strong>Press kit:</strong> <a href="[[url:press/]]">fact sheet, key art, screenshots and logos</a></p></div>
+
+<h3>Sources</h3>
+<ul class="sources">
+<li>Chart positions: Google Play charts, read by AppsXray. Trending, Strategy, 3 December 2026: <a href="https://appsxray.com/charts?country=NZ&amp;chart=trending&amp;category=GAME_STRATEGY&amp;date=2026-12-03" rel="noopener">New Zealand</a>, <a href="https://appsxray.com/charts?country=SG&amp;chart=trending&amp;category=GAME_STRATEGY&amp;date=2026-12-03" rel="noopener">Singapore</a>, <a href="https://appsxray.com/charts?country=GE&amp;chart=trending&amp;category=GAME_STRATEGY&amp;date=2026-12-03" rel="noopener">Georgia</a>. Best positions: the daily Trending, Strategy chart of each country from 28 November to 3 December 2026 (143 countries read). Top Free, Strategy: New Zealand, 3 December 2026.</li>
+<li>Installs: Google Play Console, device acquisitions, 26 November – 1 December 2026.</li>
+<li>Player rating: the public Google Play store page, 3 December 2026.</li>
+<li>Flag icons: Twemoji, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>.</li>
+</ul>
+""",
+  },
+  "ar": {
+    "kicker": "على القوائم",
+    "title": "بعد أسبوع من إطلاقها: BUNKER LINE الأولى بين ألعاب الاستراتيجية الرائجة على Google Play في نيوزيلندا",
+    "short": "BUNKER LINE الأولى بين ألعاب الاستراتيجية الرائجة على Google Play في نيوزيلندا",
+    "dek": "دخلت لعبة الاستراتيجية القادمة من بغداد قائمة نيوزيلندا مباشرة في القمة يوم 3 كانون الأول، وبلغت في أسبوعها الأول العشرة الأوائل في 25 دولة، منها سنغافورة وكندا والمملكة المتحدة والولايات المتحدة.",
+    "hero_alt": "قادة BUNKER LINE خلف الرقم واحد الذهبي، ومعه علم نيوزيلندا: الأولى بين ألعاب الاستراتيجية الرائجة",
+    "body": """
+<p class="dateline"><strong>بغداد، العراق — 4 كانون الأول (ديسمبر) 2026.</strong> بعد أسبوع من إطلاقها العالمي، تحتل لعبة BUNKER LINE <strong>المركز الأول في قائمة «الرائجة» (Trending) لألعاب الاستراتيجية على Google Play في نيوزيلندا</strong>. دخلت اللعبة، المستوحاة من أجواء الحرب العالمية الثانية والتي صمّمها وطوّرها المهندس العراقي محمد سمير، قائمة نيوزيلندا يوم 3 كانون الأول مباشرة في القمة، متقدّمة على ألعاب مثل Whiteout Survival. وفي اليوم نفسه كانت الثانية في سنغافورة والثالثة في جورجيا، بحسب AppsXray، المنصة التي تقرأ قوائم Google Play يومياً.</p>
+<div class="podium">
+<div>[[flag:nz]]<b dir="ltr">#1</b><span>نيوزيلندا</span><small>دخول جديد، 3 كانون الأول</small></div>
+<div>[[flag:sg]]<b dir="ltr">#2</b><span>سنغافورة</span><small>3 كانون الأول</small></div>
+<div>[[flag:ge]]<b dir="ltr">#3</b><span>جورجيا</span><small>3 كانون الأول</small></div>
+</div>
+<p>وفي أسبوعها الأول على Google Play، من 28 تشرين الثاني إلى 3 كانون الأول، دخلت اللعبة <strong>العشرة الأوائل على القائمة نفسها في 25 دولة</strong>. وإلى جانب نيوزيلندا وسنغافورة وجورجيا، هذه أعلى مراكزها خارج العالم العربي:</p>
+<ul class="board">
+<li>[[flag:co]]<span>كولومبيا</span><b dir="ltr">#2</b></li><li>[[flag:ca]]<span>كندا</span><b dir="ltr">#3</b></li><li>[[flag:pe]]<span>بيرو</span><b dir="ltr">#3</b></li>
+<li>[[flag:ec]]<span>الإكوادور</span><b dir="ltr">#3</b></li><li>[[flag:kz]]<span>كازاخستان</span><b dir="ltr">#4</b></li><li>[[flag:ar]]<span>الأرجنتين</span><b dir="ltr">#4</b></li>
+<li>[[flag:gb]]<span>المملكة المتحدة</span><b dir="ltr">#5</b></li><li>[[flag:th]]<span>تايلاند</span><b dir="ltr">#5</b></li><li>[[flag:uz]]<span>أوزبكستان</span><b dir="ltr">#5</b></li>
+<li>[[flag:mx]]<span>المكسيك</span><b dir="ltr">#6</b></li><li>[[flag:es]]<span>إسبانيا</span><b dir="ltr">#7</b></li><li>[[flag:tr]]<span>تركيا</span><b dir="ltr">#7</b></li>
+<li>[[flag:us]]<span>الولايات المتحدة</span><b dir="ltr">#7</b></li><li>[[flag:cl]]<span>تشيلي</span><b dir="ltr">#8</b></li><li>[[flag:az]]<span>أذربيجان</span><b dir="ltr">#9</b></li>
+</ul>
+<p class="note">وفي العالم العربي كانت BUNKER LINE الأولى في العراق وليبيا واليمن يوم 1 كانون الأول، والثالثة في مصر، والسادسة في لبنان والجزائر، والسابعة في الأردن. <a href="[[url:ar/news/number-one-trending/]]">اقرأ ذلك الخبر</a>.</p>
+<p class="note">قائمة «الرائجة» على Google Play تُبرز، في كل دولة على حدة، الألعاب التي تنمو تثبيتاتها بسرعة، وليست قائمة الألعاب الأكثر تنزيلاً. المراكز: أعلى مركز لكل دولة في قائمة «الرائجة» – استراتيجية على Google Play، من 28 تشرين الثاني إلى 3 كانون الأول 2026، كما قرأتها AppsXray.</p>
+
+<h2>وعلى قائمة أفضل الألعاب المجانية أيضاً</h2>
+<p>في نيوزيلندا جاءت BUNKER LINE أيضاً في المركز 36 بقائمة <strong>«أفضل الألعاب المجانية»</strong> الرئيسية لألعاب الاستراتيجية يوم 3 كانون الأول، وهي القائمة التي ترتّب الألعاب الجديدة والقديمة معاً.</p>
+
+<h2>كيف يصل اللاعبون</h2>
+<p>يتحدث الاستوديو بشفافية عن مصدر لاعبيه: حملة إعلانية صغيرة على Google Ads بتمويل ذاتي تعمل في بعض هذه الدول، ومنها نيوزيلندا وسنغافورة، وجاء عبرها أغلب التثبيتات التي تجاوزت 11,700 في أول ستة أيام، بحسب Google Play Console (من 26 تشرين الثاني إلى 1 كانون الأول). المراكز تُظهر سرعة نمو اللعبة هناك، أما رأي اللاعبين بعد أن يلعبوا فيظهر في تقييمهم: 4.7 من 5 على Google Play.</p>
+
+<h2>خمسة تحديثات في الأسبوع الأول</h2>
+<p>حصلت اللعبة على خمسة تحديثات منذ إطلاقها. آخرها <strong>1.0.9</strong> في 2 كانون الأول، وجاء بأول <strong>«باتل باس BUNKER»</strong>: الموسم الأول، «صيادو المدّ»، فيه 30 مستوى من الجوائز على مدى 30 يوماً، ومعه سلاحان حصريان والقائد KRAKEN، قائد جديد لا تجده إلا في الباتل باس. وصار <a href="[[url:ar/news/update-1-0-8-dead-tide/]]">طور الزومبي «المدّ الميت» من التحديث 1.0.8</a> يُفتح بعد المعركة الخامسة من الحملة، وفي أسبوعه سبع ليالٍ مختلفة.</p>
+<p>والقادم «قاعدتي»: جزيرة اللاعب الخاصة خلف خط الجبهة، تُبنى من حديد كل معركة. وهي قيد التطوير للتحديث الكبير القادم، وقد نشر الاستوديو <a href="https://msstudiogames.com/ar/news/first-look-my-base/" rel="noopener">نظرة أولى عليها</a>.</p>
+
+<h2>صُنعت في بغداد</h2>
+<p>محمد سمير مهندس يبلغ من العمر 30 عاماً، تخرّج في الجامعة التكنولوجية ببغداد، وطوّر BUNKER LINE وحده. ثم انضم إليه عضو ثانٍ في الفريق، ليتحوّل المشروع إلى MS Studio Games، وهو استوديو مستقل يخطط لإصدار ست ألعاب. <a href="[[url:ar/news/the-developer/]]">اقرأ قصته</a>.</p>
+
+<h2>التوفّر</h2>
+<p>لعبة BUNKER LINE: WW2 Tower Defense مجانية على <a href="[[play]]">Google Play</a> بـ13 لغة، وفيها مشتريات اختيارية داخل اللعبة. ويمكن لعب الحملة كاملة دون اتصال بالإنترنت.</p>
+
+<div class="boiler"><h3>عن MS Studio Games</h3>
+<p>MS Studio Games استوديو ألعاب مستقل مقرّه بغداد، العراق، أسّسه المهندس محمد سمير. أطلق أولى ألعابه، BUNKER LINE: WW2 Tower Defense، عالمياً على Google Play في تشرين الثاني (نوفمبر) 2026، ويعمل حالياً على خمس ألعاب أخرى.</p>
+<p><strong>للتواصل الإعلامي:</strong> محمد سمير، المؤسس — <a href="mailto:[[email]]">[[email]]</a><br><strong>الملف الصحفي:</strong> <a href="[[url:ar/press/]]">البطاقة التعريفية والصور والشعارات</a></p></div>
+
+<h3>المصادر</h3>
+<ul class="sources">
+<li>مواقع الترتيب: قوائم Google Play كما قرأتها AppsXray. قائمة «الرائجة» – استراتيجية، 3 كانون الأول 2026: <a href="https://appsxray.com/charts?country=NZ&amp;chart=trending&amp;category=GAME_STRATEGY&amp;date=2026-12-03" rel="noopener">نيوزيلندا</a>، <a href="https://appsxray.com/charts?country=SG&amp;chart=trending&amp;category=GAME_STRATEGY&amp;date=2026-12-03" rel="noopener">سنغافورة</a>، <a href="https://appsxray.com/charts?country=GE&amp;chart=trending&amp;category=GAME_STRATEGY&amp;date=2026-12-03" rel="noopener">جورجيا</a>. أعلى المراكز: القائمة اليومية «الرائجة» – استراتيجية لكل دولة من 28 تشرين الثاني إلى 3 كانون الأول 2026 (143 دولة). أفضل الألعاب المجانية – استراتيجية: نيوزيلندا، 3 كانون الأول 2026.</li>
+<li>التثبيتات: Google Play Console، تثبيتات الأجهزة، من 26 تشرين الثاني إلى 1 كانون الأول 2026.</li>
+<li>تقييم اللاعبين: صفحة اللعبة العامة على Google Play، 3 كانون الأول 2026.</li>
+<li>أيقونات الأعلام: Twemoji، رخصة <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>.</li>
+</ul>
+""",
+  },
+},
+# ---------------------------------------------------------------------------------------------------------------
 "number-one-trending": {
-  "date": "2026-12-01", "time": "20:30",
+  "date": "2026-12-01", "time": "20:30", "modified": "2026-12-04T10:00:00+03:00",
   "hero": {"en": ("hero-number-one-en", (960, 1920)), "ar": ("hero-number-one-ar", (960, 1920))},
   "og": {"en": "og/og-number-one-en.jpg", "ar": "og/og-number-one-ar.jpg"},
   "card": {"en": "hero-number-one-en-card-960", "ar": "hero-number-one-ar-card-960"},
@@ -34,6 +154,7 @@ ARTICLES = {
     "dek": "Five days after its global launch, the strategy game made by one engineer in Baghdad leads the chart in its home country and is in the top ten in 16 countries, including Canada, the United Kingdom and the United States.",
     "hero_alt": "BUNKER LINE’s commanders celebrate behind a golden number one: #1 trending strategy game in Iraq, Libya and Yemen",
     "body": """
+<p class="note update"><strong>Update, 4 December 2026:</strong> on 3 December BUNKER LINE also took first place on this chart in New Zealand, and in its first week it reached the top ten in 25 countries. <a href="[[url:news/number-one-in-new-zealand/]]">Read the news</a>.</p>
 <p class="dateline"><strong>BAGHDAD, IRAQ — 1 December 2026.</strong> Five days after its global launch, BUNKER LINE is <strong>number one on Google Play’s Trending chart for strategy games in Iraq</strong>, the country where it was made. The World War II tower-defense game, designed and developed by Iraqi engineer Mohammed Samir, also leads the chart in <strong>Libya</strong> and <strong>Yemen</strong>, according to AppsXray, a service that reads Google Play’s charts every day.</p>
 <div class="podium">
 <div>[[flag:iq]]<b dir="ltr">#1</b><span>Iraq</span><small>From #10 in one day</small></div>
@@ -89,6 +210,7 @@ ARTICLES = {
     "dek": "بعد خمسة أيام من إطلاقها العالمي، تتصدّر اللعبة التي طوّرها مهندس واحد في بغداد القائمة في بلدها، وهي ضمن العشرة الأوائل في 16 دولة، منها كندا والمملكة المتحدة والولايات المتحدة.",
     "hero_alt": "قادة BUNKER LINE يحتفلون خلف الرقم واحد الذهبي: الأولى بين ألعاب الاستراتيجية الرائجة في العراق وليبيا واليمن",
     "body": """
+<p class="note update"><strong>تحديث، 4 كانون الأول 2026:</strong> في 3 كانون الأول تصدّرت BUNKER LINE القائمة نفسها في نيوزيلندا أيضاً، ودخلت في أسبوعها الأول العشرة الأوائل في 25 دولة. <a href="[[url:ar/news/number-one-in-new-zealand/]]">اقرأ الخبر</a>.</p>
 <p class="dateline"><strong>بغداد، العراق — 1 كانون الأول (ديسمبر) 2026.</strong> بعد خمسة أيام من إطلاقها العالمي، تحتل لعبة BUNKER LINE <strong>المركز الأول في قائمة «الرائجة» (Trending) لألعاب الاستراتيجية على Google Play في العراق</strong>، البلد الذي صُنعت فيه. وتتصدّر اللعبة، المستوحاة من أجواء الحرب العالمية الثانية والتي صمّمها وطوّرها المهندس العراقي محمد سمير، القائمة نفسها في <strong>ليبيا</strong> و<strong>اليمن</strong> أيضاً، بحسب AppsXray، المنصة التي تقرأ قوائم Google Play يومياً.</p>
 <div class="podium">
 <div>[[flag:iq]]<b dir="ltr">#1</b><span>العراق</span><small>من المركز 10 في يوم واحد</small></div>
@@ -499,16 +621,17 @@ UI = {
   "skip": "Skip to content",
   "menu": "Menu",
   "home_title": "BUNKER LINE — WW2 tower-defense strategy game | MS Studio Games",
-  "home_desc": "BUNKER LINE is a free WW2 tower-defense strategy game for Android, made in Baghdad by MS Studio Games. #1 on Google Play’s Trending Strategy chart in Iraq, Libya and Yemen, and top ten in 16 countries (1 December 2026).",
+  "home_desc": "BUNKER LINE is a free WW2 tower-defense strategy game for Android, made in Baghdad by MS Studio Games. #1 on Google Play’s Trending Strategy chart in New Zealand (3 December 2026), and top ten in 25 countries in its first week.",
   "hero_pill_tag": "Out now",
-  "award_title": "Trending strategy game", "award_src": "Google Play, 1 December 2026",
-  "award_label": "Number one trending strategy game on Google Play in Iraq, Libya and Yemen: read the news",
-  "strip_title": "Google Play Trending, Strategy: top ten in 16 countries",
+  "award_title": "Trending strategy game", "award_src": "Google Play, 3 December 2026",
+  "award_label": "Number one trending strategy game on Google Play in New Zealand: read the news",
+  "strip_title": "Google Play Trending, Strategy: best position in each country, first week",
+  "strip_note": "In the Arab world: #1 in Iraq, Libya and Yemen (1 December), #3 in Egypt, #6 in Lebanon and Algeria, and #7 in Jordan.",
   "hero_pill": "Update 1.0.8: DEAD TIDE + Mad Inventions Workshop",
   "hero_tag": "<strong>Hold the line.</strong> A WW2 tower-defense strategy game where every battle can be won more than one way. Made in Baghdad.",
   "press_btn": "Press kit",
-  "stats": [("#1", "Iraq, Libya and Yemen · Trending Strategy"), ("#7", "United States · Trending Strategy, from #33 in one day"), ("16", "countries in the top ten · Trending Strategy"), ("8,100+", "installs in the first five days"), ("4.9", "average player rating")],
-  "stats_src": "Chart positions: Google Play Trending — Strategy, 1 December 2026, read by AppsXray. Installs: Google Ads, 27 November – 1 December. Rating: Google Play Console. Flag icons: Twemoji, CC BY 4.0.",
+  "stats": [("#1", "New Zealand · Trending Strategy, 3 December"), ("#2", "Singapore · Trending Strategy, 3 December"), ("25", "countries in the top ten · Trending Strategy, first week"), ("11,700+", "installs in the first six days"), ("4.7", "rating on Google Play")],
+  "stats_src": "Chart positions: Google Play Trending — Strategy, 28 November – 3 December 2026, read by AppsXray. Installs: Google Play Console, 26 November – 1 December; most of them came through our own small Google Ads campaign. Rating: Google Play, 3 December. Flag icons: Twemoji, CC BY 4.0.",
   "game_kicker": "The game",
   "game_title": "Every battle can be won more than one way.",
   "game_lead": "Landing craft storm a 1940s coastline wave after wave: infantry, flamers, tanks, bombers, kamikaze planes and suicide boats. Build your guns, call in the air strike, set your traps and hold the line.",
@@ -557,16 +680,17 @@ UI = {
   "skip": "انتقل إلى المحتوى",
   "menu": "القائمة",
   "home_title": "BUNKER LINE — لعبة استراتيجية ودفاع من الحرب العالمية الثانية | MS Studio Games",
-  "home_desc": "BUNKER LINE لعبة استراتيجية ودفاع مجانية لأندرويد من أجواء الحرب العالمية الثانية، صُنعت في بغداد على يد MS Studio Games. الأولى بين ألعاب الاستراتيجية الرائجة على Google Play في العراق وليبيا واليمن، وضمن العشرة الأوائل في 16 دولة (1 كانون الأول 2026).",
+  "home_desc": "BUNKER LINE لعبة استراتيجية ودفاع مجانية لأندرويد من أجواء الحرب العالمية الثانية، صُنعت في بغداد على يد MS Studio Games. الأولى بين ألعاب الاستراتيجية الرائجة على Google Play في نيوزيلندا (3 كانون الأول 2026)، وضمن العشرة الأوائل في 25 دولة في أسبوعها الأول.",
   "hero_pill_tag": "متوفر الآن",
-  "award_title": "بين ألعاب الاستراتيجية الرائجة", "award_src": "Google Play، 1 كانون الأول 2026",
-  "award_label": "الأولى بين ألعاب الاستراتيجية الرائجة على Google Play في العراق وليبيا واليمن: اقرأ الخبر",
-  "strip_title": "قائمة «الرائجة» – استراتيجية على Google Play: ضمن العشرة الأوائل في 16 دولة",
+  "award_title": "بين ألعاب الاستراتيجية الرائجة", "award_src": "Google Play، 3 كانون الأول 2026",
+  "award_label": "الأولى بين ألعاب الاستراتيجية الرائجة على Google Play في نيوزيلندا: اقرأ الخبر",
+  "strip_title": "قائمة «الرائجة» – استراتيجية على Google Play: أعلى مركز في كل دولة، الأسبوع الأول",
+  "strip_note": "وفي العالم العربي: الأولى في العراق وليبيا واليمن (1 كانون الأول)، والثالثة في مصر، والسادسة في لبنان والجزائر، والسابعة في الأردن.",
   "hero_pill": "التحديث 1.0.8: المدّ الميت + مصنع الاختراعات المجنونة",
   "hero_tag": "<strong>اصمد على الخط.</strong> لعبة استراتيجية ودفاع من أجواء الحرب العالمية الثانية، وكل معركة فيها يمكن الفوز بها بأكثر من طريقة. صُنعت في بغداد.",
   "press_btn": "الملف الصحفي",
-  "stats": [("#1", "العراق وليبيا واليمن · ألعاب الاستراتيجية الرائجة"), ("#7", "الولايات المتحدة · صعوداً من المركز 33 في يوم واحد"), ("16", "دولة ضمن العشرة الأوائل · ألعاب الاستراتيجية الرائجة"), ("+8,100", "تثبيت في أول خمسة أيام"), ("4.9", "متوسط تقييم اللاعبين")],
-  "stats_src": "مواقع الترتيب: قائمة «الرائجة» – استراتيجية على Google Play، 1 كانون الأول 2026، كما قرأتها AppsXray. التثبيتات: Google Ads، من 27 تشرين الثاني إلى 1 كانون الأول. التقييم: Google Play Console. أيقونات الأعلام: Twemoji، رخصة CC BY 4.0.",
+  "stats": [("#1", "نيوزيلندا · ألعاب الاستراتيجية الرائجة، 3 كانون الأول"), ("#2", "سنغافورة · ألعاب الاستراتيجية الرائجة، 3 كانون الأول"), ("25", "دولة ضمن العشرة الأوائل · الأسبوع الأول"), ("+11,700", "تثبيت في أول ستة أيام"), ("4.7", "التقييم على Google Play")],
+  "stats_src": "مواقع الترتيب: قائمة «الرائجة» – استراتيجية على Google Play، من 28 تشرين الثاني إلى 3 كانون الأول 2026، كما قرأتها AppsXray. التثبيتات: Google Play Console، من 26 تشرين الثاني إلى 1 كانون الأول، وأغلبها جاء عبر حملتنا الصغيرة على Google Ads. التقييم: Google Play، 3 كانون الأول. أيقونات الأعلام: Twemoji، رخصة CC BY 4.0.",
   "game_kicker": "اللعبة",
   "game_title": "كل معركة يمكن الفوز بها بأكثر من طريقة.",
   "game_lead": "زوارق الإنزال تهاجم ساحلاً من أربعينيات القرن الماضي موجةً بعد موجة: مشاة، وجنود لهب، ودبابات، وقاذفات، وطائرات كاميكازي، وزوارق انتحارية. ابنِ مدافعك، واستدعِ الغارة الجوية، وانصب فخاخك، واصمد على الخط.",
@@ -617,7 +741,7 @@ PRESS = {
     ("Developer", "MS Studio Games<br>Baghdad, Iraq"),
     ("Founder", "Eng. Mohammed Samir"),
     ("Release date", "26 November 2026 on Google Play; worldwide launch 27 November 2026"),
-    ("Latest update", "1.0.8, 1 December 2026"),
+    ("Latest update", "1.0.9, 2 December 2026"),
     ("Platform", "Android (Google Play)"),
     ("Price", "Free to play, optional in-app purchases and optional rewarded ads"),
     ("Genre", "Tower defense, strategy"),
@@ -630,9 +754,9 @@ PRESS = {
   ],
   "zip_btn": "Download the press kit",
   "s_desc": "Description",
-  "description": "<p>BUNKER LINE is a World War II tower-defense strategy game where every battle can be won more than one way. Landing craft storm a 1940s coastline wave after wave: infantry squads, flamers, tanks, bombers, kamikaze planes and suicide boats. Players build and upgrade guns in the middle of the fight, call in air strikes and an armored train, research experimental weapons in a Secret Lab and lead with one of four commanders across four regions.</p><p>Update 1.0.8 adds DEAD TIDE, a zombie survival mode, and the Mad Inventions Workshop, where players build machines inspired by real experimental designs of the war.</p>",
+  "description": "<p>BUNKER LINE is a World War II tower-defense strategy game where every battle can be won more than one way. Landing craft storm a 1940s coastline wave after wave: infantry squads, flamers, tanks, bombers, kamikaze planes and suicide boats. Players build and upgrade guns in the middle of the fight, call in air strikes and an armored train, research experimental weapons in a Secret Lab and lead with one of four commanders across four regions.</p><p>Update 1.0.8 adds DEAD TIDE, a zombie survival mode, and the Mad Inventions Workshop, where players build machines inspired by real experimental designs of the war. Update 1.0.9 brings the first BUNKER PASS, with two exclusive weapons and the commander KRAKEN.</p>",
   "s_history": "History",
-  "history": "<p>BUNKER LINE was designed and developed by Mohammed Samir, an engineer from Baghdad, working alone. The game launched worldwide on Google Play on 27 November 2026, supported by a small, self-funded ad campaign. Five days later it was number one on Google Play’s Trending Strategy chart in Iraq, Libya and Yemen and in the top ten in 16 countries, and it had received four updates, the last of them the major update 1.0.8 on 1 December. A second team member has since joined, and the project has grown into MS Studio Games.</p>",
+  "history": "<p>BUNKER LINE was designed and developed by Mohammed Samir, an engineer from Baghdad, working alone. The game launched worldwide on Google Play on 27 November 2026, supported by a small, self-funded ad campaign. One week later, on 3 December, it was number one on Google Play’s Trending Strategy chart in New Zealand, and in its first week it reached the top ten of that chart in 25 countries; in the Arab world it was first in Iraq, Libya and Yemen on 1 December. It received five updates in the first week, the last of them 1.0.9 on 2 December, with the first BUNKER PASS. A second team member has since joined, and the project has grown into MS Studio Games.</p>",
   "s_features": "Features",
   "features": [
     "Tower defense with more than one way to win: guns, air strikes, barbed wire, minefields, depth charges, naval bombardment and an armored train.",
@@ -643,23 +767,24 @@ PRESS = {
     "Four regions, each ending in a boss: the Beach, the Harbour, the Pacific and the Arctic.",
     "THE LAST LINE: an endless mode from dawn into the storm.",
     "New in 1.0.8: the DEAD TIDE zombie mode and the Mad Inventions Workshop.",
+    "New in 1.0.9: the first BUNKER PASS, with two exclusive weapons and the commander KRAKEN.",
     "The full campaign plays offline, in 13 languages.",
   ],
   "s_charts": "Chart positions",
-  "charts_intro": "Google Play, Trending — Strategy, by country, 1 December 2026, five days after the global launch. Source: AppsXray.",
-  "charts_cols": ("Position", "Country", "Since 30 Nov"),
-  "charts": [("1", "iq", "Iraq", "▲ 9"), ("1", "ly", "Libya", "New"), ("1", "ye", "Yemen", "New"), ("2", "co", "Colombia", "▲ 12"), ("3", "ca", "Canada", "New"), ("3", "eg", "Egypt", "▲ 20"), ("3", "ec", "Ecuador", "="), ("3", "pe", "Peru", "New"), ("4", "ar", "Argentina", "▲ 5"), ("5", "gb", "United Kingdom", "New"), ("5", "th", "Thailand", "New"), ("5", "uz", "Uzbekistan", "New"), ("6", "mx", "Mexico", "▲ 9"), ("6", "dz", "Algeria", "▲ 5"), ("7", "us", "United States", "▲ 26"), ("7", "kz", "Kazakhstan", "New")],
+  "charts_intro": "Google Play, Trending — Strategy: the best position of each country in the game’s first week, 28 November – 3 December 2026. Source: AppsXray.",
+  "charts_cols": ("Best position", "Country"),
+  "charts": [("1", "nz", "New Zealand", ""), ("2", "sg", "Singapore", ""), ("2", "co", "Colombia", ""), ("3", "ca", "Canada", ""), ("3", "ge", "Georgia", ""), ("3", "pe", "Peru", ""), ("3", "ec", "Ecuador", ""), ("4", "kz", "Kazakhstan", ""), ("4", "ar", "Argentina", ""), ("5", "gb", "United Kingdom", ""), ("5", "th", "Thailand", ""), ("5", "uz", "Uzbekistan", ""), ("6", "mx", "Mexico", ""), ("7", "es", "Spain", ""), ("7", "tr", "Türkiye", ""), ("7", "us", "United States", ""), ("8", "cl", "Chile", ""), ("9", "az", "Azerbaijan", "")],
   "charts_more": [
-    ("Trending, Strategy, also in", "Pakistan #11, Indonesia #13, Vietnam #16, Morocco #19, Philippines #20, India #29, Turkey #36"),
-    ("Trending, all games", "Yemen #14, Libya #28, Egypt #52, Iraq #67, Canada #72, Thailand #100, Pakistan #110, United Kingdom #119, Peru #122, Ecuador #128, Argentina #132, Uzbekistan #142, Colombia #163, Algeria #179"),
-    ("Top Free, Strategy", "Ecuador #54, Libya #98, Peru #109, Argentina #112, Iraq #131, Yemen #136, Colombia #139, Canada #175, United Kingdom #190, Egypt #192"),
-    ("Top New Free, Strategy", "Mexico #10, United Kingdom #13, Canada #15, Indonesia #15, Pakistan #18, Vietnam #18, India #26, United States #29, Philippines #30, Turkey #38"),
+    ("In the Arab world, best position", "Iraq #1, Libya #1 and Yemen #1 (1 December), Egypt #3, Lebanon #6, Algeria #6, Jordan #7"),
+    ("Top Free, Strategy", "New Zealand #36 (3 December). On 1 December: Ecuador #54, Libya #98, Peru #109, Argentina #112, Iraq #131, Yemen #136, Colombia #139, Canada #175, United Kingdom #190, Egypt #192"),
+    ("Trending, all games (1 December)", "Yemen #14, Libya #28, Egypt #52, Iraq #67, Canada #72, Thailand #100, Pakistan #110, United Kingdom #119, Peru #122, Ecuador #128, Argentina #132, Uzbekistan #142, Colombia #163, Algeria #179"),
+    ("Top New Free, Strategy (1 December)", "Mexico #10, United Kingdom #13, Canada #15, Indonesia #15, Pakistan #18, Vietnam #18, India #26, United States #29, Philippines #30, Turkey #38"),
   ],
-  "charts_note": "The Trending chart highlights games whose installs are growing quickly; it is not the chart of the most-downloaded games. Google Play serves one Top New Free list to many countries, so only countries with a different list are shown. All positions: 1 December 2026, read by AppsXray. Flag icons: Twemoji, CC BY 4.0.",
+  "charts_note": "The Trending chart highlights games whose installs are growing quickly; it is not the chart of the most-downloaded games. Our small, self-funded Google Ads campaign runs in some of these countries, New Zealand and Singapore among them. Google Play serves one Top New Free list to many countries, so only countries with a different list are shown. All positions read by AppsXray. Flag icons: Twemoji, CC BY 4.0.",
   "charts_link": "Read the news",
-  "charts_img": "Number one visual (1920 × 1080)",
+  "charts_img": "Number one visual, New Zealand (1920 × 1080)",
   "s_numbers": "Key numbers",
-  "numbers": [("8,100+", "installs in the first five days", "Google Ads, 27 Nov – 1 Dec 2026"), ("4.9 / 5", "average player rating", "Google Play Console, last 28 days"), ("4", "updates in the first week", "1.0.5 to 1.0.8"), ("13", "languages", "in the game")],
+  "numbers": [("11,700+", "installs in the first six days", "Google Play Console, 26 Nov – 1 Dec 2026; most through our small Google Ads campaign"), ("4.7 / 5", "rating on Google Play", "public store page, 3 Dec 2026"), ("5", "updates in the first week", "1.0.5 to 1.0.9"), ("13", "languages", "in the game")],
   "s_images": "Images",
   "img_keyart": "Key art, update 1.0.8 (3840 × 2160)",
   "img_shots": "Screenshots (English)",
@@ -687,7 +812,7 @@ PRESS = {
     ("المطوّر", "MS Studio Games<br>بغداد، العراق"),
     ("المؤسس", "المهندس محمد سمير"),
     ("تاريخ الإصدار", "26 تشرين الثاني (نوفمبر) 2026 على Google Play، والإطلاق العالمي في 27 تشرين الثاني 2026"),
-    ("آخر تحديث", "1.0.8، في 1 كانون الأول 2026"),
+    ("آخر تحديث", "1.0.9، في 2 كانون الأول 2026"),
     ("المنصة", "أندرويد (Google Play)"),
     ("السعر", "مجانية، مع مشتريات اختيارية داخل اللعبة وإعلانات اختيارية بمكافآت"),
     ("النوع", "دفاع الأبراج (Tower Defense)، استراتيجية"),
@@ -700,9 +825,9 @@ PRESS = {
   ],
   "zip_btn": "تنزيل الملف الصحفي",
   "s_desc": "الوصف",
-  "description": "<p>BUNKER LINE لعبة استراتيجية ودفاع من أجواء الحرب العالمية الثانية، وكل معركة فيها يمكن الفوز بها بأكثر من طريقة. زوارق الإنزال تهاجم ساحلاً من أربعينيات القرن الماضي موجةً بعد موجة: فرق مشاة، وجنود لهب، ودبابات، وقاذفات، وطائرات كاميكازي، وزوارق انتحارية. يبني اللاعب مدافعه ويطوّرها في قلب المعركة، ويستدعي الغارات الجوية والقطار المدرّع، ويطوّر أسلحة تجريبية في المختبر السري، ويقود المعارك مع واحد من أربعة قادة عبر أربع مناطق.</p><p>ويضيف التحديث 1.0.8 طور الزومبي «المدّ الميت»، و«مصنع الاختراعات المجنونة» الذي يصنع فيه اللاعبون آلات مستوحاة من تصاميم تجريبية حقيقية من الحرب.</p>",
+  "description": "<p>BUNKER LINE لعبة استراتيجية ودفاع من أجواء الحرب العالمية الثانية، وكل معركة فيها يمكن الفوز بها بأكثر من طريقة. زوارق الإنزال تهاجم ساحلاً من أربعينيات القرن الماضي موجةً بعد موجة: فرق مشاة، وجنود لهب، ودبابات، وقاذفات، وطائرات كاميكازي، وزوارق انتحارية. يبني اللاعب مدافعه ويطوّرها في قلب المعركة، ويستدعي الغارات الجوية والقطار المدرّع، ويطوّر أسلحة تجريبية في المختبر السري، ويقود المعارك مع واحد من أربعة قادة عبر أربع مناطق.</p><p>ويضيف التحديث 1.0.8 طور الزومبي «المدّ الميت»، و«مصنع الاختراعات المجنونة» الذي يصنع فيه اللاعبون آلات مستوحاة من تصاميم تجريبية حقيقية من الحرب. ويأتي التحديث 1.0.9 بأول «باتل باس BUNKER»، ومعه سلاحان حصريان والقائد KRAKEN.</p>",
   "s_history": "القصة",
-  "history": "<p>صمّم BUNKER LINE وطوّرها المهندس محمد سمير من بغداد، وحده. أُطلقت اللعبة عالمياً على Google Play في 27 تشرين الثاني (نوفمبر) 2026، بدعم من حملة إعلانية صغيرة بتمويل ذاتي. وبعد خمسة أيام صارت الأولى بين ألعاب الاستراتيجية الرائجة على Google Play في العراق وليبيا واليمن، وضمن العشرة الأوائل في 16 دولة، وحصلت على أربعة تحديثات، آخرها التحديث الكبير 1.0.8 في 1 كانون الأول. وانضم لاحقاً عضو ثانٍ إلى الفريق، ليتحوّل المشروع إلى MS Studio Games.</p>",
+  "history": "<p>صمّم BUNKER LINE وطوّرها المهندس محمد سمير من بغداد، وحده. أُطلقت اللعبة عالمياً على Google Play في 27 تشرين الثاني (نوفمبر) 2026، بدعم من حملة إعلانية صغيرة بتمويل ذاتي. وبعد أسبوع، في 3 كانون الأول، صارت الأولى بين ألعاب الاستراتيجية الرائجة على Google Play في نيوزيلندا، ودخلت في أسبوعها الأول العشرة الأوائل على تلك القائمة في 25 دولة؛ وفي العالم العربي كانت الأولى في العراق وليبيا واليمن يوم 1 كانون الأول. وحصلت على خمسة تحديثات في الأسبوع الأول، آخرها 1.0.9 في 2 كانون الأول، ومعه أول «باتل باس BUNKER». وانضم لاحقاً عضو ثانٍ إلى الفريق، ليتحوّل المشروع إلى MS Studio Games.</p>",
   "s_features": "المزايا",
   "features": [
     "دفاع بأكثر من طريقة للفوز: مدافع، وغارات جوية، وأسلاك شائكة، وحقول ألغام، وشحنات أعماق، وقصف بحري، وقطار مدرّع.",
@@ -713,23 +838,24 @@ PRESS = {
     "أربع مناطق، تنتهي كل منها بزعيم: الشاطئ، والميناء، والمحيط الهادئ، والقطب الشمالي.",
     "«الخط الأخير»: طور بلا نهاية من الفجر حتى العاصفة.",
     "جديد في 1.0.8: طور الزومبي «المدّ الميت» و«مصنع الاختراعات المجنونة».",
+    "جديد في 1.0.9: أول «باتل باس BUNKER»، ومعه سلاحان حصريان والقائد KRAKEN.",
     "الحملة كاملة تعمل دون إنترنت، وبـ13 لغة.",
   ],
   "s_charts": "مواقع الترتيب",
-  "charts_intro": "Google Play، قائمة «الرائجة» – استراتيجية، حسب الدولة، 1 كانون الأول 2026، بعد خمسة أيام من الإطلاق العالمي. المصدر: AppsXray.",
-  "charts_cols": ("المركز", "الدولة", "منذ 30 تشرين الثاني"),
-  "charts": [("1", "iq", "العراق", "▲ 9"), ("1", "ly", "ليبيا", "جديد"), ("1", "ye", "اليمن", "جديد"), ("2", "co", "كولومبيا", "▲ 12"), ("3", "ca", "كندا", "جديد"), ("3", "eg", "مصر", "▲ 20"), ("3", "ec", "الإكوادور", "="), ("3", "pe", "بيرو", "جديد"), ("4", "ar", "الأرجنتين", "▲ 5"), ("5", "gb", "المملكة المتحدة", "جديد"), ("5", "th", "تايلاند", "جديد"), ("5", "uz", "أوزبكستان", "جديد"), ("6", "mx", "المكسيك", "▲ 9"), ("6", "dz", "الجزائر", "▲ 5"), ("7", "us", "الولايات المتحدة", "▲ 26"), ("7", "kz", "كازاخستان", "جديد")],
+  "charts_intro": "Google Play، قائمة «الرائجة» – استراتيجية: أعلى مركز لكل دولة في الأسبوع الأول للعبة، من 28 تشرين الثاني إلى 3 كانون الأول 2026. المصدر: AppsXray.",
+  "charts_cols": ("أعلى مركز", "الدولة"),
+  "charts": [("1", "nz", "نيوزيلندا", ""), ("2", "sg", "سنغافورة", ""), ("2", "co", "كولومبيا", ""), ("3", "ca", "كندا", ""), ("3", "ge", "جورجيا", ""), ("3", "pe", "بيرو", ""), ("3", "ec", "الإكوادور", ""), ("4", "kz", "كازاخستان", ""), ("4", "ar", "الأرجنتين", ""), ("5", "gb", "المملكة المتحدة", ""), ("5", "th", "تايلاند", ""), ("5", "uz", "أوزبكستان", ""), ("6", "mx", "المكسيك", ""), ("7", "es", "إسبانيا", ""), ("7", "tr", "تركيا", ""), ("7", "us", "الولايات المتحدة", ""), ("8", "cl", "تشيلي", ""), ("9", "az", "أذربيجان", "")],
   "charts_more": [
-    ("الرائجة – استراتيجية، أيضاً في", "باكستان 11، إندونيسيا 13، فيتنام 16، المغرب 19، الفلبين 20، الهند 29، تركيا 36"),
-    ("الرائجة – كل الألعاب", "اليمن 14، ليبيا 28، مصر 52، العراق 67، كندا 72، تايلاند 100، باكستان 110، المملكة المتحدة 119، بيرو 122، الإكوادور 128، الأرجنتين 132، أوزبكستان 142، كولومبيا 163، الجزائر 179"),
-    ("أفضل الألعاب المجانية – استراتيجية", "الإكوادور 54، ليبيا 98، بيرو 109، الأرجنتين 112، العراق 131، اليمن 136، كولومبيا 139، كندا 175، المملكة المتحدة 190، مصر 192"),
-    ("أفضل الألعاب المجانية الجديدة – استراتيجية", "المكسيك 10، المملكة المتحدة 13، كندا 15، إندونيسيا 15، باكستان 18، فيتنام 18، الهند 26، الولايات المتحدة 29، الفلبين 30، تركيا 38"),
+    ("في العالم العربي، أعلى مركز", "العراق 1 وليبيا 1 واليمن 1 (1 كانون الأول)، مصر 3، لبنان 6، الجزائر 6، الأردن 7"),
+    ("أفضل الألعاب المجانية – استراتيجية", "نيوزيلندا 36 (3 كانون الأول). وفي 1 كانون الأول: الإكوادور 54، ليبيا 98، بيرو 109، الأرجنتين 112، العراق 131، اليمن 136، كولومبيا 139، كندا 175، المملكة المتحدة 190، مصر 192"),
+    ("الرائجة – كل الألعاب (1 كانون الأول)", "اليمن 14، ليبيا 28، مصر 52، العراق 67، كندا 72، تايلاند 100، باكستان 110، المملكة المتحدة 119، بيرو 122، الإكوادور 128، الأرجنتين 132، أوزبكستان 142، كولومبيا 163، الجزائر 179"),
+    ("أفضل الألعاب المجانية الجديدة – استراتيجية (1 كانون الأول)", "المكسيك 10، المملكة المتحدة 13، كندا 15، إندونيسيا 15، باكستان 18، فيتنام 18، الهند 26، الولايات المتحدة 29، الفلبين 30، تركيا 38"),
   ],
-  "charts_note": "قائمة «الرائجة» تُبرز الألعاب التي تنمو تثبيتاتها بسرعة، وليست قائمة الألعاب الأكثر تنزيلاً. وتعرض Google Play قائمة واحدة لأفضل الألعاب المجانية الجديدة في دول كثيرة، لذلك تظهر هنا الدول التي تختلف قائمتها فقط. كل المواقع ليوم 1 كانون الأول 2026، كما قرأتها AppsXray. أيقونات الأعلام: Twemoji، رخصة CC BY 4.0.",
+  "charts_note": "قائمة «الرائجة» تُبرز الألعاب التي تنمو تثبيتاتها بسرعة، وليست قائمة الألعاب الأكثر تنزيلاً. وحملتنا الإعلانية الصغيرة على Google Ads، بتمويل ذاتي، تعمل في بعض هذه الدول، ومنها نيوزيلندا وسنغافورة. وتعرض Google Play قائمة واحدة لأفضل الألعاب المجانية الجديدة في دول كثيرة، لذلك تظهر هنا الدول التي تختلف قائمتها فقط. كل المواقع كما قرأتها AppsXray. أيقونات الأعلام: Twemoji، رخصة CC BY 4.0.",
   "charts_link": "اقرأ الخبر",
-  "charts_img": "صورة المركز الأول (1920 × 1080)",
+  "charts_img": "صورة المركز الأول، نيوزيلندا (1920 × 1080)",
   "s_numbers": "أرقام رئيسية",
-  "numbers": [("+8,100", "تثبيت في أول خمسة أيام", "Google Ads، 27 تشرين الثاني – 1 كانون الأول 2026"), ("4.9 / 5", "متوسط تقييم اللاعبين", "Google Play Console، آخر 28 يوماً"), ("4", "تحديثات في الأسبوع الأول", "من 1.0.5 إلى 1.0.8"), ("13", "لغة", "داخل اللعبة")],
+  "numbers": [("+11,700", "تثبيت في أول ستة أيام", "Google Play Console، 26 تشرين الثاني – 1 كانون الأول 2026، وأغلبها عبر حملتنا الصغيرة على Google Ads"), ("4.7 / 5", "التقييم على Google Play", "صفحة اللعبة العامة، 3 كانون الأول 2026"), ("5", "تحديثات في الأسبوع الأول", "من 1.0.5 إلى 1.0.9"), ("13", "لغة", "داخل اللعبة")],
   "s_images": "الصور",
   "img_keyart": "الصورة الرئيسية للتحديث 1.0.8 (3840 × 2160)",
   "img_shots": "لقطات الشاشة (العربية)",
@@ -760,14 +886,14 @@ STUDIO = {
   "s_founder": "Founder",
   "founder_name": "Eng. Mohammed Samir", "founder_role": "Founder · Design and development",
   "founder_meta": ["30 · Baghdad, Iraq", "University of Technology, Baghdad"],
-  "founder_text": "<p>Mohammed Samir is an engineer and a lifelong lover of games. He designed and developed BUNKER LINE on his own; five days after its global launch, the game was number one on Google Play’s Trending Strategy chart in Iraq, Libya and Yemen. A second team member has since joined, and the project became MS Studio Games.</p><blockquote>“We are a studio now, and this is only the beginning. Soon we will be releasing six games.”</blockquote>",
+  "founder_text": "<p>Mohammed Samir is an engineer and a lifelong lover of games. He designed and developed BUNKER LINE on his own; one week after its global launch, the game was number one on Google Play’s Trending Strategy chart in New Zealand and in the top ten in 25 countries. A second team member has since joined, and the project became MS Studio Games.</p><blockquote>“We are a studio now, and this is only the beginning. Soon we will be releasing six games.”</blockquote>",
   "founder_link": "Read the full story",
   "s_games": "Our games",
   "bl_badge": "Out now on Google Play",
   "bl_text": "A WW2 tower-defense strategy game where every battle can be won more than one way.",
   "soon_num": "5", "soon_text": "more games in development. Two are already in closed testing on Google Play.",
   "s_values": "How we work",
-  "values": [("Ship fast, listen faster", "Four updates in the first week, each one shaped by what players did in the game."), ("Respect the player", "The campaign plays offline, ads are optional and pay a reward, and the odds of every crate are shown."), ("Made in Baghdad, for everyone", "13 languages from day one, and players on four continents.")],
+  "values": [("Ship fast, listen faster", "Five updates in the first week, each one shaped by what players did in the game."), ("Respect the player", "The campaign plays offline, ads are optional and pay a reward, and the odds of every crate are shown."), ("Made in Baghdad, for everyone", "13 languages from day one, and players on four continents.")],
   "s_contact": "Contact",
   "contact": "<p>Press, interviews and partnerships: <a href=\"mailto:[[email]]\">[[email]]</a>. Journalists will find everything else in the <a href=\"[[url:press/]]\">press kit</a>.</p>",
   "hero_alt": "The four BUNKER LINE commanders",
@@ -780,14 +906,14 @@ STUDIO = {
   "s_founder": "المؤسس",
   "founder_name": "المهندس محمد سمير", "founder_role": "المؤسس · التصميم والتطوير",
   "founder_meta": ["30 عاماً · بغداد، العراق", "الجامعة التكنولوجية، بغداد"],
-  "founder_text": "<p>محمد سمير مهندس وعاشق للألعاب طوال حياته. صمّم BUNKER LINE وطوّرها وحده، وبعد خمسة أيام من إطلاقها عالمياً كانت الأولى بين ألعاب الاستراتيجية الرائجة على Google Play في العراق وليبيا واليمن. ثم انضم عضو ثانٍ إلى الفريق، وصار المشروع MS Studio Games.</p><blockquote>«صرنا استوديو، وهذه مجرد البداية. قريباً سننشر ست ألعاب.»</blockquote>",
+  "founder_text": "<p>محمد سمير مهندس وعاشق للألعاب طوال حياته. صمّم BUNKER LINE وطوّرها وحده، وبعد أسبوع من إطلاقها عالمياً كانت الأولى بين ألعاب الاستراتيجية الرائجة على Google Play في نيوزيلندا، وضمن العشرة الأوائل في 25 دولة. ثم انضم عضو ثانٍ إلى الفريق، وصار المشروع MS Studio Games.</p><blockquote>«صرنا استوديو، وهذه مجرد البداية. قريباً سننشر ست ألعاب.»</blockquote>",
   "founder_link": "اقرأ القصة كاملة",
   "s_games": "ألعابنا",
   "bl_badge": "متوفرة الآن على Google Play",
   "bl_text": "لعبة استراتيجية ودفاع من أجواء الحرب العالمية الثانية، وكل معركة فيها يمكن الفوز بها بأكثر من طريقة.",
   "soon_num": "5", "soon_text": "ألعاب أخرى قيد التطوير، اثنتان منها في مرحلة الاختبار المغلق على Google Play.",
   "s_values": "كيف نعمل",
-  "values": [("نُطلق بسرعة، ونسمع أسرع", "أربعة تحديثات في الأسبوع الأول، وكل واحد منها بُني على ما فعله اللاعبون داخل اللعبة."), ("نحترم اللاعب", "الحملة تعمل دون إنترنت، والإعلانات اختيارية وتمنح مكافأة، واحتمالات كل صندوق معروضة."), ("صُنعت في بغداد، للجميع", "13 لغة منذ اليوم الأول، ولاعبون في أربع قارات.")],
+  "values": [("نُطلق بسرعة، ونسمع أسرع", "خمسة تحديثات في الأسبوع الأول، وكل واحد منها بُني على ما فعله اللاعبون داخل اللعبة."), ("نحترم اللاعب", "الحملة تعمل دون إنترنت، والإعلانات اختيارية وتمنح مكافأة، واحتمالات كل صندوق معروضة."), ("صُنعت في بغداد، للجميع", "13 لغة منذ اليوم الأول، ولاعبون في أربع قارات.")],
   "s_contact": "التواصل",
   "contact": "<p>للصحافة والمقابلات والشراكات: <a href=\"mailto:[[email]]\">[[email]]</a>. وسيجد الصحفيون كل ما يحتاجونه في <a href=\"[[url:ar/press/]]\">الملف الصحفي</a>.</p>",
   "hero_alt": "قادة BUNKER LINE الأربعة",

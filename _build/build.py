@@ -20,7 +20,7 @@ PRIVACY = "https://sites.google.com/view/bunkerlineprivacypolicy"
 EMAIL = "support@msstudiogames.com"
 FONTS = ("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700"
          "&family=Cairo:wght@700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap")
-VERSION = "20261201b"  # cache-buster for css/js
+VERSION = "20261204"  # cache-buster for css/js
 
 MONTHS_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 MONTHS_AR = ["كانون الثاني", "شباط", "آذار", "نيسان", "أيار", "حزيران", "تموز", "آب", "أيلول", "تشرين الأول", "تشرين الثاني", "كانون الأول"]
@@ -75,7 +75,8 @@ def flag(cur, code):
 
 
 LATIN_NAMES = ["BUNKER LINE: WW2 Tower Defense", "Google Play Console", "Great Panjandrum", "THE TIDE GIANT", "MS Studio Games",
-               "MAJ. SCORCH", "THE BRUTE", "BUNKER LINE", "Google Play", "Google Ads", "PHANTOM WING", "Season Pass"]
+               "MAJ. SCORCH", "THE BRUTE", "BUNKER LINE", "Google Play", "Google Ads", "PHANTOM WING", "Season Pass",
+               "Whiteout Survival", "BUNKER PASS", "TIDE HUNTERS"]
 _LATIN_RE = re.compile("|".join(re.escape(n) for n in LATIN_NAMES))
 
 
@@ -257,7 +258,7 @@ def award(lang, cur):
     u = UI[lang]
     where = "".join(f"<span>{flag(cur, c)}{esc(n)}</span>" for p, c, n, _ in PRESS[lang]["charts"] if p == "1").replace(' loading="lazy"', "")
     lau = rel(cur, "assets/img/laurel-gold.webp")
-    return f"""<a class="award" href="{rel(cur, page_path(lang, 'news/number-one-trending/'))}" aria-label="{esc(u['award_label'])}">
+    return f"""<a class="award" href="{rel(cur, page_path(lang, 'news/number-one-in-new-zealand/'))}" aria-label="{esc(u['award_label'])}">
 <span class="aw-top"><img src="{lau}" alt="" width="173" height="360"><img class="aw-n" src="{rel(cur, 'assets/img/number-one-gold.webp')}" alt="#1" width="465" height="300"><img class="aw-r" src="{lau}" alt="" width="173" height="360"></span>
 <span class="aw-t">{esc(u['award_title'])}</span>
 <span class="aw-w">{where}</span>
@@ -266,12 +267,12 @@ def award(lang, cur):
 
 
 def rank_strip(lang, cur):
-    """The sixteen top-ten countries in one line under the numbers."""
+    """Each country's best position in the first week, in one line under the numbers; the Arab countries are one line under it."""
     chips = ""
     for p, c, n, _ in PRESS[lang]["charts"]:
         cls = ' class="first"' if p == "1" else ""
         chips += f'<li{cls}>{flag(cur, c)}<span>{esc(n)}</span><b dir="ltr">#{p}</b></li>'
-    return f"""<div class="strip"><p>{bw(lang, UI[lang]['strip_title'])}</p><ul tabindex="0" aria-label="{esc(UI[lang]['strip_title'])}">{chips}</ul></div>"""
+    return f"""<div class="strip"><p>{bw(lang, UI[lang]['strip_title'])}</p><ul tabindex="0" aria-label="{esc(UI[lang]['strip_title'])}">{chips}</ul><p class="strip-note">{bw(lang, UI[lang]['strip_note'])}</p></div>"""
 
 
 # ------------------------------------------------------------------------------------------------ pages
@@ -424,9 +425,12 @@ def page_press(lang):
     zip_href = rel(cur, "assets/press/bunker-line-press-kit.zip")
     wrap = bidi_wrap if lang == "ar" else (lambda x: x)
     feats = "".join(f"<li>{esc(f)}</li>" for f in p["features"])
-    rows = "".join(f'<tr><td class="n"><bdi dir="ltr">#{n}</bdi></td><td>{flag(cur, code)} {esc(c)}</td><td class="x"><bdi>{esc(x)}</bdi></td></tr>' for n, code, c, x in p["charts"])
+    cols = p["charts_cols"]
+    rows = "".join(f'<tr><td class="n"><bdi dir="ltr">#{n}</bdi></td><td>{flag(cur, code)} {esc(c)}</td>' + (f'<td class="x"><bdi>{esc(x)}</bdi></td>' if len(cols) > 2 else "") + '</tr>'
+                   for n, code, c, x in p["charts"])
+    heads = "".join(f"<th>{h}</th>" for h in cols)
     more = "".join(f"<dt>{bw(lang, a)}</dt><dd>{bw(lang, b)}</dd>" for a, b in p["charts_more"])
-    n1 = f"bunker-line-number-one-{lang}-1920x1080.jpg"
+    n1 = f"bunker-line-number-one-nz-{lang}-1920x1080.jpg"
     nums = "".join(f'<div><b dir="ltr">{esc(a)}</b><span>{esc(b)}</span><small>{bw(lang, c)}</small></div>' for a, b, c in p["numbers"])
     keys = ["defend", "upgrade", "lab", "tactics", "boss", "endless", "kamikaze", "harbour"]
     names = dict((k, t) for k, t, _ in UI[lang]["features"])
@@ -444,13 +448,13 @@ def page_press(lang):
 <aside class="factsheet"><h2>{esc(p['fs_title'])}</h2><dl>{facts}</dl><a class="btn btn-gold" href="{zip_href}" download>{ICON['dl']}{esc(p['zip_btn'])}</a></aside>
 <div class="press-main">
 <section><h2>{esc(p['s_desc'])}</h2>{wrap(p['description'])}</section>
-<section><h2>{esc(p['s_history'])}</h2>{wrap(p['history'])}<p><a class="link-arrow" href="{rel(cur, page_path(lang, 'news/number-one-trending/'))}">{esc(p['charts_link'])}</a></p></section>
+<section><h2>{esc(p['s_history'])}</h2>{wrap(p['history'])}<p><a class="link-arrow" href="{rel(cur, page_path(lang, 'news/number-one-in-new-zealand/'))}">{esc(p['charts_link'])}</a></p></section>
 <section><h2>{esc(p['s_features'])}</h2><ul>{feats}</ul></section>
 <section><h2>{esc(p['s_charts'])}</h2><p class="muted">{bw(lang, p['charts_intro'])}</p>
-<table class="chart-table"><thead><tr><th>{p['charts_cols'][0]}</th><th>{p['charts_cols'][1]}</th><th>{p['charts_cols'][2]}</th></tr></thead><tbody>{rows}</tbody></table>
+<table class="chart-table"><thead><tr>{heads}</tr></thead><tbody>{rows}</tbody></table>
 <dl class="chart-more">{more}</dl>
 <p class="note">{bw(lang, p['charts_note'])}</p>
-<a class="keyart" href="{rel(cur, 'assets/press/' + n1)}" data-lb="numberone" style="display:block">{hero_img(cur, f'hero-number-one-{lang}', (960, 1920), ARTICLES['number-one-trending'][lang]['hero_alt'], sizes="(max-width: 1000px) 100vw, 800px")}</a>
+<a class="keyart" href="{rel(cur, 'assets/press/' + n1)}" data-lb="numberone" style="display:block">{hero_img(cur, f'hero-nz-{lang}', (960, 1920), ARTICLES['number-one-in-new-zealand'][lang]['hero_alt'], sizes="(max-width: 1000px) 100vw, 800px")}</a>
 <div class="dl-row"><a class="dl" href="{rel(cur, 'assets/press/' + n1)}" download>{ICON["dl"]}{esc(p['charts_img'])}</a></div></section>
 <section><h2>{esc(p['s_numbers'])}</h2><div class="numbers">{nums}</div></section>
 <section><h2>{esc(p['s_images'])}</h2>

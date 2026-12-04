@@ -4,7 +4,7 @@ BUNKER LINE: WW2 Tower Defense — fact sheet
 Developer        MS Studio Games, Baghdad, Iraq
 Founder          Eng. Mohammed Samir
 Release date     26 November 2026 on Google Play; worldwide launch 27 November 2026
-Latest update    1.0.8, 1 December 2026
+Latest update    1.0.9, 2 December 2026
 Platform         Android (Google Play)
 Price            Free to play; optional in-app purchases and optional rewarded ads
 Genre            Tower defense, strategy
@@ -22,28 +22,34 @@ one way. Landing craft storm a 1940s coastline wave after wave: infantry squads,
 bombers, kamikaze planes and suicide boats. Players build and upgrade guns in the middle of the
 fight, call in air strikes and an armored train, research experimental weapons in a Secret Lab and
 lead with one of four commanders across four regions. Update 1.0.8 adds DEAD TIDE, a zombie
-survival mode, and the Mad Inventions Workshop.
+survival mode, and the Mad Inventions Workshop; update 1.0.9 brings the first BUNKER PASS, with two
+exclusive weapons and the commander KRAKEN.
 
-CHART POSITIONS — Google Play, Trending, Strategy (read by AppsXray, 1 December 2026)
-  #1 Iraq (from #10 a day earlier) · #1 Libya · #1 Yemen
-  #2 Colombia · #3 Canada, Egypt, Ecuador, Peru · #4 Argentina · #5 United Kingdom, Thailand, Uzbekistan
-  #6 Mexico, Algeria · #7 United States (from #33 a day earlier), Kazakhstan
-  Also: #11 Pakistan · #13 Indonesia · #16 Vietnam · #19 Morocco · #20 Philippines · #29 India · #36 Turkey
+CHART POSITIONS — Google Play, Trending, Strategy (read by AppsXray)
+  #1 New Zealand on 3 December 2026 (new on the chart that day) · #2 Singapore · #3 Georgia, the same day
+  Best position of each country in the first week, 28 November – 3 December 2026: top ten in 25 countries
+  #1 New Zealand · #2 Singapore, Colombia · #3 Canada, Georgia, Peru, Ecuador · #4 Kazakhstan, Argentina
+  #5 United Kingdom, Thailand, Uzbekistan · #6 Mexico · #7 Spain, Türkiye, United States · #8 Chile
+  #9 Azerbaijan
+  In the Arab world: #1 Iraq, Libya and Yemen (1 December) · #3 Egypt · #6 Lebanon, Algeria · #7 Jordan
   The Trending chart highlights games whose installs are growing quickly; it is not the chart of the
-  most-downloaded games.
+  most-downloaded games. Our small, self-funded Google Ads campaign runs in some of these countries,
+  New Zealand and Singapore among them.
 
-OTHER GOOGLE PLAY CHARTS (read by AppsXray, 1 December 2026)
-  Trending, all games     #14 Yemen · #28 Libya · #52 Egypt · #67 Iraq · #72 Canada (14 countries in all)
-  Top Free, Strategy      #54 Ecuador · #98 Libya · #109 Peru · #112 Argentina · #131 Iraq · #136 Yemen
-                          #139 Colombia · #175 Canada · #190 United Kingdom · #192 Egypt
-  Top New Free, Strategy  #10 Mexico · #13 United Kingdom · #15 Canada, Indonesia · #18 Pakistan, Vietnam
-                          #26 India · #29 United States · #30 Philippines · #38 Turkey
+OTHER GOOGLE PLAY CHARTS (read by AppsXray)
+  Top Free, Strategy      #36 New Zealand (3 December 2026)
+                          1 December: #54 Ecuador · #98 Libya · #109 Peru · #112 Argentina · #131 Iraq
+                          #136 Yemen · #139 Colombia · #175 Canada · #190 United Kingdom · #192 Egypt
+  Trending, all games     1 December: #14 Yemen · #28 Libya · #52 Egypt · #67 Iraq · #72 Canada
+                          (14 countries in all)
+  Top New Free, Strategy  1 December: #10 Mexico · #13 United Kingdom · #15 Canada, Indonesia
+                          #18 Pakistan, Vietnam · #26 India · #29 United States · #30 Philippines · #38 Turkey
 
 KEY NUMBERS
-  8,100+   installs in the first five days, from a small self-funded campaign
-           (Google Ads, 27 November – 1 December 2026)
-  4.9 / 5  average player rating (Google Play Console, last 28 days)
-  4        updates in the first week (1.0.5 to 1.0.8)
+  11,700+  installs in the first six days, most of them through a small self-funded Google Ads
+           campaign (Google Play Console, 26 November – 1 December 2026)
+  4.7 / 5  players' rating on Google Play (public store page, 3 December 2026)
+  5        updates in the first week (1.0.5 to 1.0.9)
   13       languages
 
 ABOUT MS STUDIO GAMES

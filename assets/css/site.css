@@ -428,6 +428,7 @@ p { margin: 0 0 1.1em; }
 .strip li { display: inline-flex; align-items: center; gap: 8px; padding: 6px 11px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); font-size: .85rem; white-space: nowrap; }
 .strip li b { font: 700 1.15rem/1 "Barlow Condensed", var(--f-display); color: var(--gold); }
 .strip li.first { border-color: var(--gold-2); background: linear-gradient(180deg, rgba(242, 193, 78, .20), var(--surface)); }
+.strip p.strip-note { margin: 12px 0 0; color: var(--dim); font-size: .82rem; }
 @media (max-width: 700px) { .strip ul { flex-wrap: nowrap; overflow-x: auto; margin-inline: -20px; padding: 0 20px 8px; scrollbar-width: thin; scrollbar-color: var(--line-2) transparent; } }
 
 .podium { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 1.6em 0 1.8em; }
